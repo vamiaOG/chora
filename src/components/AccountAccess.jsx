@@ -3,7 +3,6 @@ import { UserCheck, LogIn, UserPlus, ShieldAlert } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import LanguageSelector from './LanguageSelector';
 import ExitButton from './ExitButton';
-import { LotusEmblem } from './BotanicalArtwork';
 
 export default function AccountAccess({ onEnterApp, onQuickExit }) {
   const { t } = useLanguage();
@@ -21,7 +20,12 @@ export default function AccountAccess({ onEnterApp, onQuickExit }) {
       <header className="sticky top-0 z-20 bg-white/95 backdrop-blur-sm border-b border-[#E2EAE3] px-4 py-2.5">
         <div className="w-full max-w-[680px] mx-auto flex items-center justify-between gap-2">
           <div className="inline-flex items-center gap-2 min-h-12">
-            <LotusEmblem className="w-8 h-8 shrink-0" />
+            <img
+              src="./icons/icon-192.png"
+              alt=""
+              aria-hidden="true"
+              className="w-8 h-8 rounded-lg object-cover shrink-0"
+            />
             <span className="text-lg font-bold text-[#1B4332] tracking-tight">
               {t('app.brandName')}
             </span>

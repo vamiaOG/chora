@@ -9,10 +9,10 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['neutral.html', 'icons/puzzle.svg', 'icons/puzzle-192.png', 'icons/puzzle-512.png'],
+      includeAssets: ['neutral.html', 'icons/icon-192.png', 'icons/icon-512.png'],
       manifest: {
-        name: 'Puzzle',
-        short_name: 'Puzzle',
+        name: 'chora',
+        short_name: 'chora',
         description: 'Classic 4x4 sliding number puzzle game.',
         theme_color: '#1B4332',
         background_color: '#FAF8F5',
@@ -21,20 +21,15 @@ export default defineConfig({
         scope: './',
         icons: [
           {
-            src: './icons/puzzle-192.png',
+            src: './icons/icon-192.png',
             sizes: '192x192',
             type: 'image/png',
           },
           {
-            src: './icons/puzzle-512.png',
+            src: './icons/icon-512.png',
             sizes: '512x512',
             type: 'image/png',
-          },
-          {
-            src: './icons/puzzle.svg',
-            sizes: 'any',
-            type: 'image/svg+xml',
-            purpose: 'any',
+            purpose: 'any maskable',
           },
         ],
       },

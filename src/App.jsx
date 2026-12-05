@@ -16,7 +16,6 @@ import EmergencyAccess from './components/EmergencyAccess';
 import Settings from './components/Settings';
 import LanguageSelector from './components/LanguageSelector';
 import ExitButton from './components/ExitButton';
-import { LotusEmblem } from './components/BotanicalArtwork';
 
 const VALID_VIEWS = new Set([
   'dashboard',
@@ -159,7 +158,12 @@ function AppShell() {
               onClick={() => navigateTo('dashboard')}
               className="inline-flex items-center gap-2 min-h-12 pr-1 rounded-full cursor-pointer"
             >
-              <LotusEmblem className="w-8 h-8 shrink-0" />
+              <img
+                src="./icons/icon-192.png"
+                alt=""
+                aria-hidden="true"
+                className="w-8 h-8 rounded-lg object-cover shrink-0"
+              />
               <span className="text-lg font-bold text-[#1B4332] tracking-tight">
                 {t('app.brandName')}
               </span>

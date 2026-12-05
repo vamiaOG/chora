@@ -115,8 +115,9 @@
     "validationError": "Maaloo maqaafi lakkoofsa bilbilaa sirrii galchi.",
     "emptyState": "Yeroo kana keessa namni amanamaan hin dabalamne.",
     "yourContactsHeading": "Quunnamtiiwwan Yeroo Keetii",
+    "demoBadge": "DEMO DATA",
     "demoContactsHeading": "Quunnamtii Fakkeenyaa (DEMO DATA)",
-    "demoContactsNote": "Fakkeenya qofa. Bilbiluu fi SMS erguun hojii hin hojjetan.",
+    "demoContactsNote": "Quunnamtiiwwan fakkeessaa lakkoofsa bilbilaa agarsiisaa fayyadaman. Appii bilbilaa banuu yookiin qophii SMS yaaluuf Bilbili fi SMS Ergi fayyadamuu dandeessa.",
     "call": "Bilbili",
     "sendSms": "SMS Ergi",
     "callNotice": "Bilbili cuqaasuun appii bilbilaa bana. Bilbilli kan godhamu achitti yoo cuqaaste qofa."

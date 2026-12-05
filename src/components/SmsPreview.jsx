@@ -17,8 +17,9 @@ export default function SmsPreview({ contact, onClose }) {
 
   const handleLocationChange = useCallback(
     (desc) => {
-      if (desc) {
-        setMessageBody(t('sms.templateWithLocation', { location: desc }));
+      const cleaned = desc ? desc.replace(/^near\s+/i, '').trim() : '';
+      if (cleaned) {
+        setMessageBody(t('sms.templateWithLocation', { location: cleaned }));
       } else {
         setMessageBody(t('sms.templateWithoutLocation'));
       }
@@ -47,10 +48,17 @@ export default function SmsPreview({ contact, onClose }) {
         <h2 className="text-xl font-bold text-[#1B4332]">{t('sms.title')}</h2>
       </header>
 
-      <div className="p-3 rounded-xl bg-[#F3EFE8] text-sm">
-        <span className="font-semibold text-[#1F2937]">{t('sms.recipient')}: </span>
-        <span className="text-[#1B4332] font-bold">{contact.name}</span>
-        <span className="text-[#4B5563] font-mono ml-2">({contact.phone})</span>
+      <div className="p-3 rounded-xl bg-[#F3EFE8] text-sm flex flex-wrap items-center gap-2">
+        <div>
+          <span className="font-semibold text-[#1F2937]">{t('sms.recipient')}: </span>
+          <span className="text-[#1B4332] font-bold">{contact.name}</span>
+          <span className="text-[#4B5563] font-mono ml-2">({contact.phone})</span>
+        </div>
+        {contact.isDemo && (
+          <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[#FEF3C7] text-[#1F2937]">
+            {t('contacts.demoBadge')}
+          </span>
+        )}
       </div>
 
       {step === 'ask' && (

@@ -115,8 +115,9 @@
     "validationError": "በጃኻ ስምን ቅኑዕ ቁጽሪ ስልክን ኣእቱ።",
     "emptyState": "ኣብዚ እዋን ገና ዝእመን ሰብ ኣይተወሰኸን።",
     "yourContactsHeading": "ናይዚ እዋን ሰባትካ",
+    "demoBadge": "DEMO DATA",
     "demoContactsHeading": "ናይ መርኣዪ ሰባት (DEMO DATA)",
-    "demoContactsNote": "ምሳሌታት ጥራይ። ናይ ምድዋልን SMSን መጠወቒታት ኣይሰርሑን።",
+    "demoContactsNote": "ናይ መርኣዪ ቁጽሪ ስልኪ ዝጥቀሙ ልብ-ወለድ ሰባት። ናይ ስልኪ መደወሊ ወይ ምድላው SMS ንምፍታን ደውልን SMS ስደድን ክትጥቀም ትኽእል።",
     "call": "ደውል",
     "sendSms": "SMS ስደድ",
     "callNotice": "ደውል ምጥዋቕ ናይ ስልኪ መደወሊ ኣፕ ይኸፍት። ጻውዒት ዝግበር ኣብኡ ምስ ጠወቕካ ጥራይ እዩ።"

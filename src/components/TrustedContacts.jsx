@@ -206,7 +206,11 @@ export default function TrustedContacts({ contacts, setContacts, onBack }) {
         </div>
         <div className="space-y-3">
           {DEMO_CONTACTS.map((demo) => (
-            <ContactCard key={demo.id} contact={demo} />
+            <ContactCard
+              key={demo.id}
+              contact={demo}
+              onPrepareSms={(target) => setSmsTarget(target)}
+            />
           ))}
         </div>
       </section>

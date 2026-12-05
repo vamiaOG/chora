@@ -5,7 +5,7 @@ import { buildTelUri } from '../utils/privacyUtils';
 export default function ContactCard({ contact, onEdit, onDelete, onPrepareSms }) {
   const { t } = useLanguage();
   const isDemo = Boolean(contact.isDemo);
-  const telHref = isDemo ? null : buildTelUri(contact.phone);
+  const telHref = buildTelUri(contact.phone);
 
   return (
     <article
@@ -21,7 +21,7 @@ export default function ContactCard({ contact, onEdit, onDelete, onPrepareSms })
             <h3 className="text-base font-bold text-[#1F2937]">{contact.name}</h3>
             {isDemo && (
               <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[#FEF3C7] text-[#1F2937]">
-                {t('app.demoBadge')}
+                {t('contacts.demoBadge')}
               </span>
             )}
           </div>
@@ -53,25 +53,23 @@ export default function ContactCard({ contact, onEdit, onDelete, onPrepareSms })
         )}
       </div>
 
-      {!isDemo && (
-        <div className="grid grid-cols-2 gap-2.5 pt-1">
-          <a
-            href={telHref || '#'}
-            className="min-h-12 px-3 rounded-xl bg-[#1B4332] hover:bg-[#2D6A4F] text-[#FAF8F5] text-sm font-semibold inline-flex items-center justify-center gap-2"
-          >
-            <Phone className="w-4 h-4" aria-hidden="true" />
-            <span>{t('contacts.call')}</span>
-          </a>
-          <button
-            type="button"
-            onClick={() => onPrepareSms(contact)}
-            className="min-h-12 px-3 rounded-xl border border-[#1B4332] bg-white hover:bg-[#E8F0EC] text-[#1B4332] text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
-          >
-            <MessageSquare className="w-4 h-4" aria-hidden="true" />
-            <span>{t('contacts.sendSms')}</span>
-          </button>
-        </div>
-      )}
+      <div className="grid grid-cols-2 gap-2.5 pt-1">
+        <a
+          href={telHref || '#'}
+          className="min-h-12 px-3 rounded-xl bg-[#1B4332] hover:bg-[#2D6A4F] text-[#FAF8F5] text-sm font-semibold inline-flex items-center justify-center gap-2"
+        >
+          <Phone className="w-4 h-4" aria-hidden="true" />
+          <span>{t('contacts.call')}</span>
+        </a>
+        <button
+          type="button"
+          onClick={() => onPrepareSms(contact)}
+          className="min-h-12 px-3 rounded-xl border border-[#1B4332] bg-white hover:bg-[#E8F0EC] text-[#1B4332] text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <MessageSquare className="w-4 h-4" aria-hidden="true" />
+          <span>{t('contacts.sendSms')}</span>
+        </button>
+      </div>
     </article>
   );
 }

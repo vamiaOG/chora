@@ -115,8 +115,9 @@
     "validationError": "እባክዎ ስም እና ትክክለኛ ስልክ ቁጥር ያስገቡ።",
     "emptyState": "በዚህ ክፍለ-ጊዜ ገና ምንም የሚታመን እውቂያ አልተጨመረም።",
     "yourContactsHeading": "የክፍለ-ጊዜ እውቂያዎችዎ",
+    "demoBadge": "DEMO DATA",
     "demoContactsHeading": "የናሙና እውቂያዎች (DEMO DATA)",
-    "demoContactsNote": "ልብ-ወለድ ምሳሌዎች ብቻ። የመደወል እና የSMS ቁልፎች አይሰሩም።",
+    "demoContactsNote": "የማሳያ ስልክ ቁጥሮችን የሚጠቀሙ ልብ-ወለድ እውቂያዎች። የስልክ መደወያውን ወይም የSMS ዝግጅትን ለመሞከር ደውል እና SMS ላክን መጠቀም ይችላሉ።",
     "call": "ደውል",
     "sendSms": "SMS ላክ",
     "callNotice": "ደውልን መጫን የስልክ መደወያ መተግበሪያውን ይከፍታል። ጥሪ የሚደረገው እዚያ ሲጫኑ ብቻ ነው።"

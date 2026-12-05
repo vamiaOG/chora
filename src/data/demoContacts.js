@@ -1,7 +1,8 @@
 /**
  * Fictional demonstration contacts ONLY.
  * Kept strictly separate from user-entered contacts.
- * Phone numbers are non-functional placeholders with no active call/SMS links.
+ * Uses clearly identified demonstration phone numbers so users can test
+ * the device dialer (tel:) and SMS preparation workflows without real numbers.
  */
 export const DEMO_CONTACTS = [
   {

@@ -1,0 +1,322 @@
+{
+  "app": {
+    "neutralTitle": "Pazilii Lakkoofsaa",
+    "online": "Toora irra",
+    "offline": "Toora ala",
+    "demoBadge": "AGARSIISA (DEMO)",
+    "simulatedBadge": "FAKKEEFFAME (SIMULATED)",
+    "notConnectedBadge": "WAL HIN QABANNE (NOT CONNECTED)",
+    "notRealService": "ODEFFANNOO AGARSIISAA – TAJAAJILA DHUGAA MITI",
+    "back": "Deebi'i",
+    "close": "Cufi",
+    "cancel": "Haqi",
+    "save": "Olkaa'i",
+    "edit": "Gulaali",
+    "delete": "Balleessi",
+    "search": "Barbaadi",
+    "skip": "Irra darbi",
+    "languageLabel": "Afaan",
+    "privacyNote": "Yeroo fayyadamaa odeeffannoon meeshaa kana qofa irratti akka turuuf qophaa'e. Odeeffannoon gara qopheessitootaatti hin ergamu, kuusaa biraawuzarii keessattis hin kuufamu.",
+    "historyNotice": "Bilbilliifi ergaan gabaabaan (SMS) meeshaa keessan irraa banamu galmee bilbilaa, appii ergaa fi nama ergameef biratti mul'achuu danda'a."
+  },
+  "puzzle": {
+    "title": "Number Puzzle",
+    "subtitle": "Lakkoofsota 1–15 tartiibaan sirreessi.",
+    "moves": "Tarkaanfii",
+    "newGame": "Tapha Haaraa",
+    "restart": "Irra Deebi'i",
+    "solvedTitle": "Paziliin Xumurameera!",
+    "solvedMessage": "Lakkoofsota 15n tarkaanfii {moves} keessatti sirreessiteetta.",
+    "emptyTile": "Bakka duwwaa",
+    "tileLabel": "Lakkoofsa {number}"
+  },
+  "pin": {
+    "title": "Koodii Galchi",
+    "subtitle": "Itti fufuuf koodii dijiitii 4 galchi.",
+    "clear": "Qulqulleessi",
+    "backspace": "Haqi",
+    "submit": "Itti Fufi",
+    "demoDisclaimer": "Seensa agarsiisaa qofa — eegumsa sadarkaa olaanaa miti."
+  },
+  "safeMode": {
+    "title": "Yaadannoo Guyyaa",
+    "subtitle": "Yaadannoo salphaa toora alaafi lakkooftuu yeroo kanaa.",
+    "tallyLabel": "Lakkooftuu",
+    "increment": "+1",
+    "reset": "Haaromsi",
+    "noteLabel": "Yaadannoo Gabaabaa",
+    "notePlaceholder": "Ofii keetiif yaadannoo idilee barreessi...",
+    "returnToPuzzle": "Gara Pazilii Lakkoofsaatti Deebi'i"
+  },
+  "account": {
+    "title": "Seensa Yeroo",
+    "subtitle": "Akka keessummaatti battalumatti itti fufi yookiin fuula agarsiisaa yaali.",
+    "guestButton": "Akka Keessummaatti Itti Fufi",
+    "guestDescription": "Galmaa'uu malee tajaajiloota hunda battalumatti fayyadami.",
+    "loginButton": "Seeni (Agarsiisa)",
+    "registerButton": "Galmaa'i (Agarsiisa)",
+    "demoNotice": "Galmee fi seensi agarsiisa qofa. Jecha iccitii dhugaa hin fuudhu, odeeffannoo hin kuusu.",
+    "demoUsernameLabel": "Maqaa mul'atu (agarsiisaaf qofa)",
+    "demoUsernamePlaceholder": "Maqaa filannoo",
+    "demoPasscodeLabel": "Koodii agarsiisaa (jecha iccitii dhugaa miti)",
+    "demoPasscodePlaceholder": "Barreeffama yeroo",
+    "enterDemo": "Itti Fufi (Agarsiisa)",
+    "customPinTitle": "Qindaa'ina PIN Agarsiisaa (Yeroo Kanaaf Qofa)",
+    "customPinDescription": "Koodii agarsiisaa durtii: 1234 appii bana, 0000 haala nagaatti geessa. Asitti koodii yeroo jijjiiruu dandeessa.",
+    "customPinPlaceholder": "Dijiitii 4",
+    "updatePin": "PIN Yeroo Kaa'i",
+    "pinUpdated": "PIN yeroo kanaa haaromfameera."
+  },
+  "nav": {
+    "dashboard": "Fuula Duraa",
+    "emergency": "Gargaarsa Hatattamaa",
+    "exit": "Ba'i",
+    "exitAria": "Battalumatti gara fuula pazilii idileetti ba'i (Escape)"
+  },
+  "dashboard": {
+    "title": "Deeggarsaafi Nageenya",
+    "subtitle": "Wanti hundi yeroo kanaaf meeshaa keessan qofa irra tura.",
+    "cards": {
+      "contacts": {
+        "title": "Namoota Amanamoo",
+        "subtitle": "Lakkoofsa dhuunfaa qindeessi & SMS qopheessi"
+      },
+      "findHelp": {
+        "title": "Gargaarsa Barbaadi",
+        "subtitle": "Tarree agarsiisaa fakkeessaa ilaali"
+      },
+      "record": {
+        "title": "Galmeessi",
+        "subtitle": "Agarsiisa galmee fakkeessaa"
+      },
+      "learn": {
+        "title": "Baradhu",
+        "subtitle": "Qajeelfama, jechootaa fi karoora nageenyaa"
+      }
+    }
+  },
+  "contacts": {
+    "title": "Namoota Amanamoo",
+    "subtitle": "Namoota amantu harkaan dabali. Tarreen bilbilaa meeshaa keetii hin banamu.",
+    "addTitle": "Nama Amanamaa Dabali",
+    "editTitle": "Quunnamtii Gulaali",
+    "nameLabel": "Maqaa",
+    "namePlaceholder": "Maqaa galchi",
+    "phoneLabel": "Lakkoofsa bilbilaa",
+    "phonePlaceholder": "fakkeenyaaf 0911000000",
+    "relationshipLabel": "Hariiroo",
+    "relationships": {
+      "family": "Miseensa maatii",
+      "friend": "Hiriyaa",
+      "other": "Nama amanamaa biraa"
+    },
+    "addButton": "Quunnamtii Dabali",
+    "saveChanges": "Jijjiirama Olkaa'i",
+    "validationError": "Maaloo maqaafi lakkoofsa bilbilaa sirrii galchi.",
+    "emptyState": "Yeroo kana keessa namni amanamaan hin dabalamne.",
+    "yourContactsHeading": "Quunnamtiiwwan Yeroo Keetii",
+    "demoContactsHeading": "Quunnamtii Fakkeenyaa (DEMO DATA)",
+    "demoContactsNote": "Fakkeenya qofa. Bilbiluu fi SMS erguun hojii hin hojjetan.",
+    "call": "Bilbili",
+    "sendSms": "SMS Ergi",
+    "callNotice": "Bilbili cuqaasuun appii bilbilaa bana. Bilbilli kan godhamu achitti yoo cuqaaste qofa."
+  },
+  "sms": {
+    "title": "SMS Hatattamaa Qopheessi",
+    "recipient": "Gara",
+    "stepLocationQuestion": "Bakka tilmaamaan jirtu ergaa keessatti dabaluu barbaaddaa?",
+    "includeLocationYes": "Eeyyee, naannoo koo ilaali",
+    "includeLocationNo": "Lakki, bakka malee qopheessi",
+    "locationConsentNote": "Yoo Eeyyee jette qofa meeshaan kee hayyama bakkaa gaafata. Lakkoofsi GPS gonkumaa hin mul'atu, hin ergamus.",
+    "locating": "Qajeelfama naannoo toora alaa ilaalaa jira...",
+    "locationMatched": "Naannoon tilmaamaa qajeelfama toora alaan argame:",
+    "locationApproximateNotice": "Ibsi kun tilmaama qofa. Asii gaditti gulaaluu yookiin haquu dandeessa.",
+    "locationUnavailable": "Naannoo kee ofumaan toora alaan adda baasuun hin danda'amne. Harkaan barreessuu yookiin dhiisuu dandeessa.",
+    "manualLocationLabel": "Ibsa naannoo yookiin mallattoo (filannoo)",
+    "manualLocationPlaceholder": "fakkeenyaaf naannoo Daandii Boolee",
+    "removeLocation": "Bakka ergaa keessaa haqi",
+    "applyLocation": "Ergaa haaromsi",
+    "previewLabel": "Appii ergaa banuun dura ergaa ilaaliiti gulaali",
+    "openSmsApp": "Appii Ergaa Bani",
+    "smsHonesty": "Ergaan ofumaan hin ergamu. Appii ergaa keessatti 'Ergi' cuqaasuu qabda. Erguuf tajaajilli bilbilaa barbaachisa.",
+    "templateWithoutLocation": "Gargaarsi na barbaachisuu danda'a. Maaloo dafii na quunnami. Maaloo naaf bilbili yookiin ergaa naaf ergi.",
+    "templateWithLocation": "Gargaarsi na barbaachisuu danda'a. Maaloo dafii na quunnami.\n\nBakki ani amma jiru naannoo {location} ti."
+  },
+  "findHelp": {
+    "title": "Gargaarsa Barbaadi",
+    "demoBanner": "DEMO DATA – NOT A REAL SERVICE. Dhaabbileen, bakkeewwaniifi lakkoofsonni asii gadii fakkeenya uumamaa qofa; tajaajila dhugaa miti.",
+    "searchPlaceholder": "Fakkeenya agarsiisaa barbaadi...",
+    "areaLabel": "Naannoon calali (filannoo harkaa)",
+    "categoryLabel": "Gosaan calali",
+    "mapTitle": "Kaartaa Agarsiisaa (Odeeffannoo Fakkeenyaa Qofa)",
+    "mapCaption": "Fakkii bakkeewwan fakkeenyaa. Teessoo dhugaa miti.",
+    "noResults": "Fakkeenyi agarsiisaa filannoo keetiin wal simu hin jiru.",
+    "viewDetails": "Bal'ina Ilaali",
+    "servicesHeading": "Tajaajiloota Agarsiisaa",
+    "contactHeading": "Bilbila Agarsiisaa (Hin Hojjetu)",
+    "noCallWarning": "Odeeffannoon kun fakkeenya waan ta'eef hidhoonni bilbilaa fi kallattii cufamaniiru.",
+    "areas": {
+      "all": "Naannoolee Hunda (Irra darbi)",
+      "addis_ababa": "Finfinnee (Fakkeenya)",
+      "adama": "Adaamaa (Fakkeenya)",
+      "hawassa": "Hawaasaa (Fakkeenya)",
+      "bahir_dar": "Baahir Daar (Fakkeenya)"
+    },
+    "categories": {
+      "all": "Gosoota Hunda",
+      "counseling": "Gorsa",
+      "legal": "Odeeffannoo Seeraa",
+      "medical": "Yaala",
+      "shelter": "Iddoo Quubannaa"
+    }
+  },
+  "record": {
+    "title": "Galmeessi (Agarsiisa Fakkeessaa)",
+    "simulatedBanner": "SIMULATED DEMONSTRATION ONLY. Maayikroofoonii, kaameeraa yookiin fe'iinsa faayilii hin fayyadamu. Wanti waraabamu, olkaa'amu yookiin ergamu hin jiru.",
+    "startSimulated": "Lakkooftuu Fakkeessaa Jalqabi",
+    "stopSimulated": "Fakkeessaa Dhaabi",
+    "statusIdle": "Fakkeessaan qophii dha (hayyamni hin gaafatamne)",
+    "statusRunning": "Yeroo fakkeessaa lakkaa'aa jira — sagaleen yookiin viidiyoon hin waraabamu",
+    "noteLabel": "Yaadannoo Fakkeessaa (Yaadannoo Yeroo Qofa)",
+    "notePlaceholder": "Fuula kana yaaluuf yaadannoo yeroo barreessi...",
+    "addDemoEntry": "Fakkeenya Fakkeessaa Agarsiisi",
+    "clearSessionEntries": "Fakkeenya Yeroo Qulqulleessi",
+    "examplesHeading": "Fakkeenyawwan Agarsiisaa",
+    "syntheticTag": "SYNTHETIC DEMO DATA",
+    "examples": {
+      "oneTitle": "Fakkeenya Yaadannoo Guyyaa (Fakkeessaa)",
+      "oneBody": "Guyyaafi yaadannoon gabaabaan akkamitti akka mul'atu agarsiisuuf fakkeenya qophaa'e.",
+      "twoTitle": "Fakkeenya Mallattoo Sagalee (Fakkeessaa)",
+      "twoBody": "00:42 — Mallattoo agarsiisaa qofa. Faayiliin sagalee hin jiru."
+    }
+  },
+  "learn": {
+    "title": "Baradhu & Karoorfadhu",
+    "subtitle": "Qajeelfama gabaabaa toora ala hojjetu.",
+    "draftNotice": "Draft – pending native-speaker review.",
+    "paths": {
+      "helpNow": {
+        "title": "Amma gargaarsa nan barbaada",
+        "summary": "Yoo amma nageenyi sitti hin dhaga'amne tarkaanfii ariifataa.",
+        "points": [
+          "Yoo danda'ame gara kutaa nagaa, ollaa yookiin bakka namni jirutti siqi.",
+          "Lakkoofsota hatattamaa banuuf yookiin nama amantutti bilbiluuf 'Gargaarsa Hatattamaa' fayyadami.",
+          "Yeroo kamiyyuu gara fuula paziliitti deebi'uuf 'Ba'i' (yookiin Escape) cuqaasi."
+        ]
+      },
+      "someoneToTalk": {
+        "title": "Nama haasofsiisu",
+        "summary": "Nama amantu yookiin sarara gargaarsaa quunnamuu.",
+        "points": [
+          "Waan hunda al takkaatti ibsuun si hin barbaachisu.",
+          "Ergaan gabaabaan 'Haasa'uu dandeenyaa?' jedhu jalqabuuf gahaa dha.",
+          "Sararri akka 909 yookiin 7711 gargaaruu danda'a; dura naannoo keetti hojjechuu isaa mirkaneeffadhu."
+        ]
+      },
+      "legalInfo": {
+        "title": "Odeeffannoo seeraa",
+        "summary": "Filannoowwan deeggarsaa ilaalchisee qabxiiwwan yaadatamuu qaban.",
+        "points": [
+          "Dhaabbileen deeggarsa seeraa akka EWLA (7711) naannoolee Itoophiyaa tokko tokkotti gorsa kennu.",
+          "Dafii bahuun yoo si barbaachise waraqaa eenyummaa yookiin sanadoota barbaachisoo yaadadhu.",
+          "Appiin kun gorsa seeraa hin kennu, gabaasa seeraas hin galmeessu."
+        ]
+      },
+      "medicalSupport": {
+        "title": "Deeggarsa yaalaa",
+        "summary": "Miidhaa yookiin rakkoo fayyaa ariifataa booda yaala argachuu.",
+        "points": [
+          "Yoo miidhaan yookiin dhukkubbiin jiraate dafii buufata fayyaa yookiin hospitaala dhiyoo deemi.",
+          "Tajaajila ambulaansiitiif Fannoo Diimaa 907 ilaaluu dandeessa (naannoon garaagarummaa qaba).",
+          "Ogeeyyii fayyaatiif waan sitti tolu qofa himi."
+        ]
+      },
+      "findFacility": {
+        "title": "Dhaabbata barbaadi",
+        "summary": "Tajaajila naannoo dhugaa karaa nagaan akkamitti akka argatan karoorfachuu.",
+        "points": [
+          "Kutaan 'Gargaarsa Barbaadi' jedhu MVP kana keessatti tarree fakkeessaa qofa qaba.",
+          "Tajaajila dhugaatiif sa'aatii hojii fi teessoo karaa namoota amantuu mirkaneeffadhu.",
+          "Yoo danda'ame geejjiba yookiin bakka walga'ii nagaa dursee karoorfadhu."
+        ]
+      }
+    },
+    "phrasesTitle": "Jechoota Ani Dubbachuu Danda'u",
+    "phrasesSubtitle": "Nama tokko yeroo quunnamtu jechoota salphaa fayyadamuu dandeessu.",
+    "phrases": [
+      "Amma nageenyi natti hin dhaga'amu. Bilbila irratti na waliin turuu dandeessaa?",
+      "Maaloo bakka uummataa naannoo koo jirutti wal arguu dandeenyaa?",
+      "Naannoo kootti deeggarsa yaalaa yookiin seeraa argachuuf odeeffannoon barbaada.",
+      "Har'a booda yoo ana irraa hin dhageenye maaloo naaf bilbilii na gaafadhu."
+    ],
+    "safetyPlanTitle": "Karoora Nageenya Dhuunfaa (Yaadannoo Qofa)",
+    "safetyPlanSubtitle": "Tarree filannoo yaadannoo yeroo qofa keessa turu. Hin kuufamu, hin qoodamus.",
+    "safetyPlanItems": {
+      "saferPlace": "Bakka nagaa dhiyoo deemuu danda'u yaaduu (ollaa, fira, waajjira uummataa).",
+      "trustedPerson": "Nama amanamaa tokko kan bilbiluu yookiin ergaa erguu danda'u filachuu.",
+      "essentials": "Wantoota barbaachisoo yaadachuu (chaarjarii bilbilaa, waraqaa eenyummaa, maallaqa xiqqoo, qoricha).",
+      "codeWord": "Akka bilbilli na barbaachisu agarsiisuuf hiriyaa waliin jecha idilee tokko irratti waliigaluu."
+    },
+    "assistantOpen": "Gargaaraa Barreeffamaa Bani (Agarsiisa)"
+  },
+  "emergency": {
+    "title": "Gargaarsa Hatattamaa",
+    "subtitle": "Lakkoofsota gabaabaa Itoophiyaa. Toora ala ni mul'atu; bilbiluuf neetiworkiin bilbilaa barbaachisa.",
+    "draftReviewNotice": "Draft – pending native-speaker review.",
+    "verifyBadge": "Verify before use",
+    "availabilityNote": "Argamni tajaajilaa, uwwisni fi sa'aatiin hojii bakkaa fi tajaajila bilbilaatiin garaagarummaa qabaachuu danda'a.",
+    "callButton": "Bilbili",
+    "callDisclaimer": "Bilbili cuqaasuun appii bilbilaa bana. Bilbilli ofumaan hin godhamu.",
+    "separateNote": "Lakkoofsonni hatattamaa quunnamtii amanamoo dhuunfaa kee irraa addatti kaa'amu."
+  },
+  "hotlines": {
+    "police": {
+      "name": "Poolisii Hatattamaa",
+      "description": "Sarara hatattamaa poolisii biyyaalessaa."
+    },
+    "ambulance": {
+      "name": "Ambulaansii – Fannoo Diimaa Itoophiyaa",
+      "description": "Sarara ambulaansii hatattamaa fi geejjiba yaalaa."
+    },
+    "child": {
+      "name": "Sarara Gargaarsa Daa'immanii",
+      "description": "Sarara deeggarsaa fi qajeelfamaa daa'immanii fi dargaggootaaf."
+    },
+    "ewla": {
+      "name": "Waldaa Abbootii Seeraa Dubartoota Itoophiyaa (EWLA)",
+      "description": "Sarara odeeffannoo seeraa fi deeggarsaa dubartootaaf."
+    },
+    "fire": {
+      "name": "Tajaajila Balaa Ibiddaa fi Hatattamaa",
+      "description": "Sarara hatattamaa balaa ibiddaa fi lubbuu baraaruu."
+    }
+  },
+  "assistant": {
+    "title": "Gargaaraa Barreeffamaa (Agarsiisa)",
+    "disclaimer": "SCRIPTED DEMONSTRATION ASSISTANT – AI MITI, GORSA MITI, WAL HIN QABANNE. Deebii dursee qophaa'e qofa.",
+    "prompt": "Qajeelfama dursee qophaa'e arguuf mataduree filadhu yookiin jecha gabaabaa barreessi:",
+    "inputPlaceholder": "Jecha barreessi (fkn gargaarsa, seera, yaala)...",
+    "send": "Qajeelfama Agarsiisi",
+    "quickTopics": {
+      "urgent": "Gargaarsa hatattamaan barbaada",
+      "talk": "Nama haasofsiisu",
+      "contacts": "Akkaataa SMS itti qopheessan",
+      "privacy": "Iccitiin akkamitti hojjeta"
+    },
+    "responses": {
+      "default": "To'annoon harka kee jira. Yeroo barbaaddetti 'Baradhu' ilaaluu, 'Namoota Amanamoo' keessatti SMS qopheessuu yookiin 'Gargaarsa Hatattamaa' banuu dandeessa.",
+      "urgent": "Yoo gargaarsa hatattamaa barbaadde lakkoofsota asii gadii ilaali. Bilbiluu fi dhiisuu murtiin kan keeti.",
+      "talk": "Gargaarsa gaafachuun tarkaanfii xiqqoo tokkoon jalqabuu danda'a. 'Baradhu' keessaa 'Jechoota Ani Dubbachuu Danda'u' ilaali.",
+      "contacts": "'Namoota Amanamoo' keessatti nama harkaan dabalee SMS qopheessuu dandeessa. Appii ergaa kee keessatti 'Ergi' yoo hin cuqaasin homtuu hin ergamu.",
+      "privacy": "Agarsiisni kun yeroo daawwannaa keetii odeeffannoo yaadannoo yeroo keessa qofa kaa'a; yeroo 'Ba'i' cuqaastu ni qulqulleessa."
+    },
+    "urgentMatchBanner": "Jechi hatattamaa argameera — Lakkoofsonni hatattamaa asii gaditti mul'atu. Kun walitti fufinsa jechaa salphaa qofa malee madaallii ogeessaa miti."
+  },
+  "readAloud": {
+    "listen": "Sagaleen Dubbisi",
+    "stop": "Dubbisuu Dhaabi",
+    "unsupported": "Sagaleen dubbisuun biraawuzarii kana keessatti hin deeggaramu.",
+    "noVoiceForLang": "Afaan kanaaf sagaleen meeshaa hin argamne; dubbisuun sirrii ta'uu dhiisuu yookiin toora ala hojjechuu dhiisuu danda'a.",
+    "networkNote": "Hubachiisa: Sagaleen meeshaa tokko tokko akkaataa bilbilaa yookiin biraawuzariitiin intarneetii barbaaduu danda'a."
+  }
+}

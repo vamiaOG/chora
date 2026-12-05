@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Puzzle">
+  <rect width="128" height="128" rx="24" fill="#1B4332" />
+  <rect x="18" y="18" width="40" height="40" rx="8" fill="#FAF8F5" />
+  <rect x="70" y="18" width="40" height="40" rx="8" fill="#2D6A4F" />
+  <rect x="18" y="70" width="40" height="40" rx="8" fill="#2D6A4F" />
+  <text x="38" y="46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#1B4332">1</text>
+  <text x="90" y="46" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#FAF8F5">2</text>
+  <text x="38" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#FAF8F5">3</text>
+</svg>

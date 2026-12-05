@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puzzle</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #faf8f5;
+        color: #1f2937;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        padding: 1.5rem;
+      }
+      .card {
+        width: 100%;
+        max-width: 380px;
+        background: #ffffff;
+        border: 1px solid #e5e1d8;
+        border-radius: 1rem;
+        padding: 1.75rem;
+        text-align: center;
+        box-shadow: 0 4px 16px rgba(31, 41, 55, 0.06);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0.5rem;
+        margin: 1.25rem auto;
+        max-width: 220px;
+        background: #e5e1d8;
+        padding: 0.5rem;
+        border-radius: 0.75rem;
+      }
+      .tile {
+        aspect-ratio: 1 / 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #1b4332;
+        color: #faf8f5;
+        font-weight: 700;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+      }
+      .empty {
+        background: #f3efe8;
+      }
+      a.btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0 1.25rem;
+        border-radius: 0.75rem;
+        background: #1b4332;
+        color: #faf8f5;
+        text-decoration: none;
+        font-weight: 600;
+        margin-top: 0.5rem;
+      }
+      a.btn:focus-visible {
+        outline: 3px solid #d97706;
+        outline-offset: 2px;
+      }
+      p {
+        color: #4b5563;
+        font-size: 0.95rem;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1 style="margin: 0 0 0.5rem; font-size: 1.5rem;">Number Puzzle</h1>
+      <p>Classic 4&times;4 sliding tile puzzle. Arrange tiles 1 through 15 in order.</p>
+      <div class="grid" aria-hidden="true">
+        <div class="tile">1</div><div class="tile">2</div><div class="tile">3</div><div class="tile">4</div>
+        <div class="tile">5</div><div class="tile">6</div><div class="tile">7</div><div class="tile">8</div>
+        <div class="tile">9</div><div class="tile">10</div><div class="tile">11</div><div class="tile">12</div>
+        <div class="tile">13</div><div class="tile">14</div><div class="tile">15</div><div class="tile empty"></div>
+      </div>
+      <a class="btn" href="./">Play Number Puzzle</a>
+    </main>
+  </body>
+</html>

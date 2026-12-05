@@ -1,0 +1,322 @@
+{
+  "app": {
+    "neutralTitle": "Number Puzzle",
+    "online": "Online",
+    "offline": "Offline",
+    "demoBadge": "DEMO",
+    "simulatedBadge": "SIMULATED",
+    "notConnectedBadge": "NOT CONNECTED",
+    "notRealService": "DEMO DATA – NOT A REAL SERVICE",
+    "back": "Back",
+    "close": "Close",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Remove",
+    "search": "Search",
+    "skip": "Skip",
+    "languageLabel": "Language",
+    "privacyNote": "Designed to minimize traces and keep information on this device during the session. Nothing is sent to developers or stored in browser storage.",
+    "historyNotice": "Phone calls and SMS messages opened from your device may still appear in your device call log, messaging app, and to the recipient."
+  },
+  "puzzle": {
+    "title": "Number Puzzle",
+    "subtitle": "Slide tiles 1–15 into numerical order.",
+    "moves": "Moves",
+    "newGame": "New Game",
+    "restart": "Restart",
+    "solvedTitle": "Puzzle Complete!",
+    "solvedMessage": "You arranged all 15 tiles in {moves} moves.",
+    "emptyTile": "Empty space",
+    "tileLabel": "Tile {number}"
+  },
+  "pin": {
+    "title": "Enter Code",
+    "subtitle": "Enter a 4-digit code to continue.",
+    "clear": "Clear",
+    "backspace": "Delete",
+    "submit": "Continue",
+    "demoDisclaimer": "Demonstration access only — not production security."
+  },
+  "safeMode": {
+    "title": "Daily Scratchpad",
+    "subtitle": "Simple offline notes and quick tally for this session.",
+    "tallyLabel": "Counter",
+    "increment": "+1",
+    "reset": "Reset",
+    "noteLabel": "Quick Note",
+    "notePlaceholder": "Write a neutral reminder for yourself...",
+    "returnToPuzzle": "Return to Number Puzzle"
+  },
+  "account": {
+    "title": "Session Access",
+    "subtitle": "Continue immediately as a guest or try the demonstration sign-in screens.",
+    "guestButton": "Continue as Guest",
+    "guestDescription": "Full access to all features right away. No account or personal details needed.",
+    "loginButton": "Login (Demo)",
+    "registerButton": "Register (Demo)",
+    "demoNotice": "Registration and login are simulated demonstrations only. No real passwords are collected and no account data is saved.",
+    "demoUsernameLabel": "Display name (demo only)",
+    "demoUsernamePlaceholder": "Optional nickname",
+    "demoPasscodeLabel": "Demo code (not a real password)",
+    "demoPasscodePlaceholder": "Any temporary text",
+    "enterDemo": "Continue (Demo)",
+    "customPinTitle": "Demo PIN Settings (Session Only)",
+    "customPinDescription": "Default demo PINs: 1234 opens the app, 0000 opens Safe Mode. You can set a temporary session PIN below (resets when you exit).",
+    "customPinPlaceholder": "4 digits",
+    "updatePin": "Set Session PIN",
+    "pinUpdated": "Temporary session PIN updated."
+  },
+  "nav": {
+    "dashboard": "Home",
+    "emergency": "Emergency Help",
+    "exit": "Exit",
+    "exitAria": "Quick exit to neutral puzzle page (Escape key)"
+  },
+  "dashboard": {
+    "title": "Support & Safety",
+    "subtitle": "Everything stays on your device during this session.",
+    "cards": {
+      "contacts": {
+        "title": "Trusted Contacts",
+        "subtitle": "Manage personal contacts & prepare SMS"
+      },
+      "findHelp": {
+        "title": "Find Help",
+        "subtitle": "Browse fictional demo support listings"
+      },
+      "record": {
+        "title": "Record",
+        "subtitle": "Simulated recording demonstration"
+      },
+      "learn": {
+        "title": "Learn",
+        "subtitle": "Guides, phrases & safety checklist"
+      }
+    }
+  },
+  "contacts": {
+    "title": "Trusted Contacts",
+    "subtitle": "Add people you trust manually. Your device contact list is never accessed.",
+    "addTitle": "Add Trusted Contact",
+    "editTitle": "Edit Contact",
+    "nameLabel": "Name",
+    "namePlaceholder": "Enter a name",
+    "phoneLabel": "Phone number",
+    "phonePlaceholder": "e.g. 0911000000",
+    "relationshipLabel": "Relationship",
+    "relationships": {
+      "family": "Family member",
+      "friend": "Friend",
+      "other": "Other trusted person"
+    },
+    "addButton": "Add Contact",
+    "saveChanges": "Save Changes",
+    "validationError": "Please enter both a name and a valid phone number.",
+    "emptyState": "No trusted contacts added in this session yet.",
+    "yourContactsHeading": "Your Session Contacts",
+    "demoContactsHeading": "Sample Contacts (DEMO DATA)",
+    "demoContactsNote": "Fictional placeholders only. Call and SMS actions are disabled on demo contacts.",
+    "call": "Call",
+    "sendSms": "Send SMS",
+    "callNotice": "Tapping Call opens your device phone app. A call only happens if you place it there."
+  },
+  "sms": {
+    "title": "Prepare Emergency SMS",
+    "recipient": "To",
+    "stepLocationQuestion": "Include an approximate nearby place in your message?",
+    "includeLocationYes": "Yes, check my area",
+    "includeLocationNo": "No, prepare without location",
+    "locationConsentNote": "Your device will only ask for location permission if you tap Yes. Coordinates are never shown or included in the message.",
+    "locating": "Checking local offline area guide...",
+    "locationMatched": "Approximate area found using offline guide:",
+    "locationApproximateNotice": "This description is approximate. You can edit or remove it below.",
+    "locationUnavailable": "Could not identify a nearby area automatically offline. You may type a description manually or leave it out.",
+    "manualLocationLabel": "Area or landmark description (optional)",
+    "manualLocationPlaceholder": "e.g. near Bole Road or bus station",
+    "removeLocation": "Remove location from message",
+    "applyLocation": "Update message text",
+    "previewLabel": "Review and edit message before opening your SMS app",
+    "openSmsApp": "Open Messaging App",
+    "smsHonesty": "No message is sent automatically. You must press Send inside your messaging app. Sending an SMS requires cellular service.",
+    "templateWithoutLocation": "I may need help. Please contact me as soon as possible. Please call or message me.",
+    "templateWithLocation": "I may need help. Please contact me as soon as possible.\n\nMy current location is near {location}."
+  },
+  "findHelp": {
+    "title": "Find Help",
+    "demoBanner": "DEMO DATA – NOT A REAL SERVICE. All organizations, locations, and numbers below are fictional examples and are not verified or active.",
+    "searchPlaceholder": "Search fictional examples...",
+    "areaLabel": "Filter by area (manual selection)",
+    "categoryLabel": "Filter by category",
+    "mapTitle": "Illustrative Map (Fictional Demonstration Data Only)",
+    "mapCaption": "Schematic layout of fictional example locations. Not real addresses or service providers.",
+    "noResults": "No fictional demo entries match your current filters.",
+    "viewDetails": "View Details",
+    "servicesHeading": "Demonstration Services",
+    "contactHeading": "Demonstration Contact (Not Functional)",
+    "noCallWarning": "Call and directions links are disabled because these entries are fictional.",
+    "areas": {
+      "all": "All Areas (Skip selection)",
+      "addis_ababa": "Addis Ababa (Fictional)",
+      "adama": "Adama (Fictional)",
+      "hawassa": "Hawassa (Fictional)",
+      "bahir_dar": "Bahir Dar (Fictional)"
+    },
+    "categories": {
+      "all": "All Categories",
+      "counseling": "Counseling",
+      "legal": "Legal Info",
+      "medical": "Medical",
+      "shelter": "Shelter"
+    }
+  },
+  "record": {
+    "title": "Record (Simulated Demo)",
+    "simulatedBanner": "SIMULATED DEMONSTRATION ONLY. No microphone, camera, or file upload is used. Nothing is recorded, saved, or uploaded.",
+    "startSimulated": "Start Simulated Timer",
+    "stopSimulated": "Stop Simulation",
+    "statusIdle": "Simulation ready (no permissions requested)",
+    "statusRunning": "Simulating active timer — no real audio or video is captured",
+    "noteLabel": "Simulated Draft Note (Session Memory Only)",
+    "notePlaceholder": "Try typing a temporary note to test the interface...",
+    "addDemoEntry": "Preview Simulated Entry",
+    "clearSessionEntries": "Clear Session Previews",
+    "examplesHeading": "Synthetic Demonstration Examples",
+    "syntheticTag": "SYNTHETIC DEMO DATA",
+    "examples": {
+      "oneTitle": "Example Timeline Note (Fictional)",
+      "oneBody": "Sample illustration showing how a brief date and reminder might look in a journal interface.",
+      "twoTitle": "Example Voice Memo Placeholder (Fictional)",
+      "twoBody": "00:42 — Placeholder demonstration label. No audio file exists."
+    }
+  },
+  "learn": {
+    "title": "Learn & Plan",
+    "subtitle": "Short, clear guides available offline.",
+    "draftNotice": "English source content.",
+    "paths": {
+      "helpNow": {
+        "title": "I need help now",
+        "summary": "Quick steps if you feel unsafe right now.",
+        "points": [
+          "Move to a safer room, neighbor, or busy public place if you can.",
+          "Use Emergency Help to open official hotline numbers or call a trusted contact.",
+          "Tap Exit (or press Escape) anytime to switch to the neutral puzzle page."
+        ]
+      },
+      "someoneToTalk": {
+        "title": "Someone to talk to",
+        "summary": "Reaching out to a trusted person or helpline.",
+        "points": [
+          "You do not have to explain everything at once.",
+          "A short message like 'Can we talk?' is enough to start.",
+          "Helplines like 909 or 7711 may help; verify local availability first."
+        ]
+      },
+      "legalInfo": {
+        "title": "Legal information",
+        "summary": "Basic steps to keep in mind about support options.",
+        "points": [
+          "Legal aid organizations such as EWLA (7711) provide guidance in parts of Ethiopia.",
+          "Keep important IDs or documents in mind if you ever need to leave quickly.",
+          "This app does not provide legal advice or file legal reports."
+        ]
+      },
+      "medicalSupport": {
+        "title": "Medical support",
+        "summary": "Getting care after an injury or urgent health need.",
+        "points": [
+          "If injured or in pain, seek care at a trusted clinic or hospital as soon as possible.",
+          "For ambulance service, you can check Red Cross 907 (availability varies by area).",
+          "Tell medical staff only what you feel comfortable sharing."
+        ]
+      },
+      "findFacility": {
+        "title": "Find a facility",
+        "summary": "Planning how to locate real local services safely.",
+        "points": [
+          "The Find Help tab in this MVP contains fictional demo listings only.",
+          "For real services, confirm hours and locations through trusted local networks.",
+          "Plan transport or a safe meeting spot ahead of time when possible."
+        ]
+      }
+    },
+    "phrasesTitle": "Words I Can Say",
+    "phrasesSubtitle": "Simple phrases you can read or adapt when contacting someone.",
+    "phrases": [
+      "I am not feeling safe right now. Can you stay on the phone with me?",
+      "Could you please meet me at a public place near me?",
+      "I need information about medical or legal support in my area.",
+      "Please check on me later today if you do not hear from me."
+    ],
+    "safetyPlanTitle": "Personal Safety Plan (Memory Only)",
+    "safetyPlanSubtitle": "Optional checklist kept in memory only. Nothing is saved or shared.",
+    "safetyPlanItems": {
+      "saferPlace": "Think of a safer place I can go nearby (neighbor, relative, public office).",
+      "trustedPerson": "Choose one trusted person I can call or message.",
+      "essentials": "Keep key items in mind (phone charger, ID, small amount of cash, medicine).",
+      "codeWord": "Agree on a simple everyday word with a friend to signal I need a call."
+    },
+    "assistantOpen": "Open Scripted Helper (Demo)"
+  },
+  "emergency": {
+    "title": "Emergency Help",
+    "subtitle": "Official Ethiopian short-code numbers. Reachable offline; calling requires cellular signal.",
+    "draftReviewNotice": "",
+    "verifyBadge": "Verify before use",
+    "availabilityNote": "Service availability, coverage, and operating hours may vary by location and carrier.",
+    "callButton": "Call",
+    "callDisclaimer": "Tapping Call opens your device phone dialer. No call is placed automatically.",
+    "separateNote": "Emergency numbers are kept separate from your personal Trusted Contacts."
+  },
+  "hotlines": {
+    "police": {
+      "name": "Police Emergency",
+      "description": "National police emergency dispatch line."
+    },
+    "ambulance": {
+      "name": "Ambulance – Ethiopian Red Cross",
+      "description": "Emergency ambulance and medical transport line."
+    },
+    "child": {
+      "name": "Child Helpline",
+      "description": "Support and referral helpline for children and youth."
+    },
+    "ewla": {
+      "name": "Ethiopian Women Lawyers Association (EWLA)",
+      "description": "Legal information and support helpline for women."
+    },
+    "fire": {
+      "name": "Fire and Emergency Services",
+      "description": "Fire response and rescue emergency line."
+    }
+  },
+  "assistant": {
+    "title": "Scripted Assistant (Demo)",
+    "disclaimer": "SCRIPTED DEMONSTRATION ASSISTANT – NOT AI, NOT A COUNSELOR, NOT CONNECTED. Predefined calm responses only.",
+    "prompt": "Choose a topic below or type a short word to see a scripted guide:",
+    "inputPlaceholder": "Type a word (e.g. help, legal, medical)...",
+    "send": "Show Guide",
+    "quickTopics": {
+      "urgent": "I need urgent help",
+      "talk": "Someone to talk to",
+      "contacts": "How to message a contact",
+      "privacy": "How privacy works here"
+    },
+    "responses": {
+      "default": "You are in control here. You can explore Learn, prepare an SMS in Trusted Contacts, or tap Emergency Help at any time.",
+      "urgent": "If you need immediate help, please review the emergency numbers below. You decide whether to place a call.",
+      "talk": "Reaching out can start with one small step. Look at 'Words I Can Say' in Learn for short, calm phrases.",
+      "contacts": "In Trusted Contacts, you can add someone manually and prepare an SMS. Nothing is sent unless you press Send in your SMS app.",
+      "privacy": "This demo keeps everything in temporary memory during your visit and clears it when you tap Exit."
+    },
+    "urgentMatchBanner": "Urgent keyword detected — Emergency numbers are shown below. This is simple keyword matching, not an assessment."
+  },
+  "readAloud": {
+    "listen": "Read Aloud",
+    "stop": "Stop Reading",
+    "unsupported": "Read-aloud is not supported in this browser.",
+    "noVoiceForLang": "No device voice was found for this language; playback may not sound accurate or may not work offline.",
+    "networkNote": "Note: Some device voices require an internet connection depending on your phone or browser."
+  }
+}

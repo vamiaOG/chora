@@ -1,36 +1,19 @@
 import { useState } from 'react';
-import { UserCheck, LogIn, UserPlus, KeyRound, ShieldAlert } from 'lucide-react';
+import { UserCheck, LogIn, UserPlus, ShieldAlert } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import LanguageSelector from './LanguageSelector';
 import ExitButton from './ExitButton';
 import { LotusEmblem } from './BotanicalArtwork';
 
-export default function AccountAccess({
-  onEnterApp,
-  onQuickExit,
-  sessionPin,
-  onUpdateSessionPin,
-}) {
+export default function AccountAccess({ onEnterApp, onQuickExit }) {
   const { t } = useLanguage();
   const [mode, setMode] = useState(null); // 'login' | 'register' | null
   const [nickname, setNickname] = useState('');
   const [demoCode, setDemoCode] = useState('');
-  const [newPin, setNewPin] = useState('');
-  const [pinSaved, setPinSaved] = useState(false);
 
   const handleDemoSubmit = (e) => {
     e.preventDefault();
     onEnterApp(mode || 'guest');
-  };
-
-  const handlePinUpdate = (e) => {
-    e.preventDefault();
-    if (/^\d{4}$/.test(newPin) && newPin !== '0000') {
-      onUpdateSessionPin(newPin);
-      setNewPin('');
-      setPinSaved(true);
-      setTimeout(() => setPinSaved(false), 3000);
-    }
   };
 
   return (
@@ -149,42 +132,6 @@ export default function AccountAccess({
               </button>
             </form>
           )}
-
-          {/* Demo PIN Configuration (Session Memory Only) */}
-          <section className="pt-3 border-t border-[#E5E0D5] space-y-2.5">
-            <div className="flex items-center gap-2 text-sm font-semibold text-[#1F2937]">
-              <KeyRound className="w-4 h-4 text-[#1B4332]" aria-hidden="true" />
-              <h2>{t('account.customPinTitle')}</h2>
-            </div>
-            <p className="text-xs text-[#4B5563] leading-relaxed">
-              {t('account.customPinDescription')} (Active: <span className="font-mono font-semibold">{sessionPin}</span>)
-            </p>
-            <form onSubmit={handlePinUpdate} className="flex gap-2">
-              <input
-                type="text"
-                inputMode="numeric"
-                pattern="\d{4}"
-                maxLength={4}
-                value={newPin}
-                onChange={(e) => setNewPin(e.target.value.replace(/\D/g, '').slice(0, 4))}
-                placeholder={t('account.customPinPlaceholder')}
-                aria-label={t('account.customPinPlaceholder')}
-                className="flex-1 min-h-12 px-3 rounded-xl border border-[#D1C9BA] bg-[#FAF8F5] text-sm font-mono"
-              />
-              <button
-                type="submit"
-                disabled={!/^\d{4}$/.test(newPin) || newPin === '0000'}
-                className="min-h-12 px-4 rounded-xl border border-[#1B4332] text-[#1B4332] hover:bg-[#E8F0EC] disabled:opacity-40 text-sm font-semibold cursor-pointer"
-              >
-                {t('account.updatePin')}
-              </button>
-            </form>
-            {pinSaved && (
-              <p role="status" className="text-xs font-medium text-[#1B4332]">
-                {t('account.pinUpdated')}
-              </p>
-            )}
-          </section>
 
           <p className="text-xs text-[#4B5563] leading-relaxed border-t border-[#E5E0D5] pt-3">
             {t('app.privacyNote')}

@@ -37,7 +37,7 @@
     "clear": "Clear",
     "backspace": "Delete",
     "submit": "Continue",
-    "demoDisclaimer": "Demonstration access only — not production security."
+    "demoDisclaimer": "Demonstration-level protection only — not production-grade authentication."
   },
   "safeMode": {
     "title": "Daily Scratchpad",
@@ -70,6 +70,7 @@
   },
   "nav": {
     "dashboard": "Home",
+    "settings": "Settings",
     "emergency": "Emergency Help",
     "exit": "Exit",
     "exitAria": "Quick exit to neutral puzzle page (Escape key)"
@@ -323,5 +324,36 @@
     "unsupported": "Read-aloud is not supported in this browser.",
     "noVoiceForLang": "No device voice was found for this language; playback may not sound accurate or may not work offline.",
     "networkNote": "Note: Some device voices require an internet connection depending on your phone or browser."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Control optional access protection and calling preferences on this device.",
+    "pinProtectionLabel": "PIN Protection",
+    "pinProtectionDesc": "Off by default. When enabled, a 4-digit PIN is required after completing the puzzle.",
+    "pinDemoNotice": "Demonstration-level protection only — not production-grade authentication. Stored locally on this device as a salted SHA-256 hash; never stored in plain text or sent anywhere.",
+    "createPinTitle": "Create a 4-digit PIN",
+    "currentPinLabel": "Current 4-digit PIN",
+    "newPinLabel": "New 4-digit PIN",
+    "confirmPinLabel": "Confirm 4-digit PIN",
+    "savePinButton": "Save PIN",
+    "changePinButton": "Change PIN",
+    "disablePinButton": "Disable PIN",
+    "confirmDisablePin": "Verify & Disable PIN",
+    "pinLengthError": "Please enter a 4-digit numeric PIN.",
+    "pinReservedError": "0000 is reserved. Please choose another 4-digit PIN.",
+    "pinMismatchError": "PIN entries do not match. Please enter the same 4-digit PIN twice.",
+    "pinIncorrectError": "Current PIN is incorrect.",
+    "pinEnabledSuccess": "PIN Protection is now ON.",
+    "pinChangedSuccess": "Your PIN has been updated.",
+    "pinDisabledSuccess": "PIN Protection is now OFF.",
+    "autoCallingLabel": "Automatic Calling",
+    "autoCallingDesc": "Off by default. Applies to trusted contacts, demo contacts, and emergency hotlines.",
+    "autoCallingOffNote": "When OFF, tapping Call displays a confirmation dialog with the contact's name and number before opening your phone app.",
+    "autoCallingOnNote": "When ON, tapping Call immediately opens your device's phone app (tel:) without an extra app confirmation dialog. Calls still depend on your device dialer."
+  },
+  "callConfirm": {
+    "title": "Confirm Phone Call",
+    "notice": "Confirming opens your device's phone application (tel:). Your device may ask to confirm, and opening the phone app does not guarantee a call was completed.",
+    "confirm": "Open Phone App"
   }
 }

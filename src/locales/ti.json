@@ -70,6 +70,7 @@
   },
   "nav": {
     "dashboard": "መበገሲ",
+    "settings": "ምምዕርራይ",
     "emergency": "ህጹጽ ሓገዝ",
     "exit": "ውጻእ",
     "exitAria": "ብቕልጡፍ ናብ ተራ ገጽ ሕንቅልቅል ውጻእ (Escape)"
@@ -323,5 +324,36 @@
     "unsupported": "ብድምጺ ምንባብ ኣብዚ መርበብ ኣይድገፍን።",
     "noVoiceForLang": "ነዚ ቋንቋ ናይ መሳርሒ ድምጺ ኣይተረኽበን፤ ንባብ ቅኑዕ ከይከውን ወይ ካብ መስመር ወጻኢ ከይሰርሕ ይኽእል።",
     "networkNote": "መተሓሳሰቢ፡ ገለ ናይ መሳርሒ ድምጽታት ብመሰረት ስልክኻ ወይ መርበብካ ኢንተርኔት ክደልዩ ይኽእሉ።"
+  },
+  "settings": {
+    "title": "ምምዕርራይ",
+    "subtitle": "ኣብዚ መሳርሒ ኣማራጺ ሓለዋ PINን ምርጫ ምድዋልን ኣመሓድር።",
+    "pinProtectionLabel": "ሓለዋ PIN",
+    "pinProtectionDesc": "ብነባሪ ዕጹው እዩ። ምስ ዝኽፈት ድሕሪ ምዝዛም ሕንቅልቅል 4-ኣሃዝ PIN ይሕተት።",
+    "pinDemoNotice": "ናይ መርኣዪ ደረጃ ሓለዋ ጥራይ — ናይ ሓቂ ደረጃ ድሕነት ኣይኮነን። ኣብዚ መሳርሒ ከም salted SHA-256 hash ጥራይ ይዕቀብ፤ ብግልጺ ጽሑፍ ኣይዕቀብን ወይ ናብ ካልእ ኣይስደድን።",
+    "createPinTitle": "4-ኣሃዝ PIN ፍጠር",
+    "currentPinLabel": "ናይ ሕጂ 4-ኣሃዝ PIN",
+    "newPinLabel": "ሓድሽ 4-ኣሃዝ PIN",
+    "confirmPinLabel": "4-ኣሃዝ PIN ኣረጋግጽ",
+    "savePinButton": "PIN ዓቅብ",
+    "changePinButton": "PIN ቀይር",
+    "disablePinButton": "PIN ኣጥፍእ",
+    "confirmDisablePin": "ኣረጋግጽ & PIN ኣጥፍእ",
+    "pinLengthError": "በጃኻ 4-ኣሃዝ ቁጽሪ PIN ኣእቱ።",
+    "pinReservedError": "0000 ዝተሓዝአ እዩ። በጃኻ ካልእ 4-ኣሃዝ PIN ምረጽ።",
+    "pinMismatchError": "PINታት ኣይተሰማምዑን። በጃኻ ሓደ ዓይነት 4-ኣሃዝ PIN ክልተ ግዜ ኣእቱ።",
+    "pinIncorrectError": "ናይ ሕጂ PIN ቅኑዕ ኣይኮነን።",
+    "pinEnabledSuccess": "ሓለዋ PIN ሕጂ ክፉት እዩ።",
+    "pinChangedSuccess": "PINካ ተሓዲሱ ኣሎ።",
+    "pinDisabledSuccess": "ሓለዋ PIN ሕጂ ዕጹው እዩ።",
+    "autoCallingLabel": "ቀጥታዊ ምድዋል",
+    "autoCallingDesc": "ብነባሪ ዕጹው እዩ። ንዝእመኑ ሰባት፣ ናይ መርኣዪ ሰባትን ህጹጻት መስመራትን ይሰርሕ።",
+    "autoCallingOffNote": "ዕጹው እንተኾይኑ፣ ደውል ምጥዋቕ ናይ ስልኪ ኣፕ ቅድሚ ምኽፋቱ ስምን ቁጽርን ዘርኢ መረጋገጺ መስኮት የርኢ።",
+    "autoCallingOnNote": "ክፉት እንተኾይኑ፣ ደውል ምጥዋቕ ብዘይ ተወሳኺ መረጋገጺ ብቐጥታ ናይ መሳርሒኻ ስልኪ ኣፕ (tel:) ይኸፍት።"
+  },
+  "callConfirm": {
+    "title": "ጻውዒት ስልኪ ኣረጋግጽ",
+    "notice": "ምርግጋጽ ናይ መሳርሒኻ ስልኪ ኣፕ (tel:) ይኸፍት። መሳርሒኻ መረጋገጺ ክሓትት ይኽእል፤ ናይ ስልኪ ኣፕ ምኽፋት ጻውዒት ከም ዝተዛዘመ ኣየረጋግጽን።",
+    "confirm": "ናይ ስልኪ ኣፕ ክፈት"
   }
 }

@@ -2,23 +2,32 @@ import { useState } from 'react';
 import { Delete, ArrowLeft } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
-export default function PinScreen({ expectedPin, onUnlock, onSafeMode, onCancel }) {
+export default function PinScreen({ onVerifyPin, onUnlock, onSafeMode, onCancel }) {
   const { t } = useLanguage();
   const [digits, setDigits] = useState('');
+  const [checking, setChecking] = useState(false);
 
-  const evaluatePin = (code) => {
-    if (code === expectedPin) {
-      onUnlock();
-    } else if (code === '0000') {
-      onSafeMode();
-    } else {
-      // Return silently to the puzzle without revealing hints
-      onCancel();
+  const evaluatePin = async (code) => {
+    setChecking(true);
+    try {
+      if (code === '0000') {
+        onSafeMode();
+        return;
+      }
+      const valid = await onVerifyPin(code);
+      if (valid) {
+        onUnlock();
+      } else {
+        // Return silently to the puzzle without revealing hints
+        onCancel();
+      }
+    } finally {
+      setChecking(false);
     }
   };
 
   const handleDigit = (d) => {
-    if (digits.length >= 4) return;
+    if (checking || digits.length >= 4) return;
     const next = digits + d;
     setDigits(next);
     if (next.length === 4) {

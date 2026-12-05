@@ -4,8 +4,9 @@ import { useLanguage } from '../context/LanguageContext';
 import { createShuffledBoard, canMoveTile, moveTile, isSolved } from '../utils/puzzleUtils';
 
 const HOLD_DURATION_MS = 1500;
+const SOLVED_REDIRECT_DELAY_MS = 650;
 
-export default function SlidingPuzzle({ onRevealPin }) {
+export default function SlidingPuzzle({ onCompletePuzzle }) {
   const { t } = useLanguage();
   const [initialBoard, setInitialBoard] = useState(() => createShuffledBoard());
   const [board, setBoard] = useState(() => initialBoard);
@@ -14,6 +15,14 @@ export default function SlidingPuzzle({ onRevealPin }) {
   const holdTimerRef = useRef(null);
 
   const solved = isSolved(board);
+
+  useEffect(() => {
+    if (!solved) return undefined;
+    const timer = setTimeout(() => {
+      onCompletePuzzle();
+    }, SOLVED_REDIRECT_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [solved, onCompletePuzzle]);
 
   useEffect(() => {
     return () => {
@@ -34,7 +43,7 @@ export default function SlidingPuzzle({ onRevealPin }) {
     clearHoldTimer();
     holdTimerRef.current = setTimeout(() => {
       holdTimerRef.current = null;
-      onRevealPin();
+      onCompletePuzzle();
     }, HOLD_DURATION_MS);
   };
 

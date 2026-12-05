@@ -1,9 +1,11 @@
 import { Phone, MessageSquare, Pencil, Trash2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { useSettings } from '../context/SettingsContext';
 import { buildTelUri } from '../utils/privacyUtils';
 
 export default function ContactCard({ contact, onEdit, onDelete, onPrepareSms }) {
   const { t } = useLanguage();
+  const { autoCalling, requestCall } = useSettings();
   const isDemo = Boolean(contact.isDemo);
   const telHref = buildTelUri(contact.phone);
 
@@ -54,13 +56,30 @@ export default function ContactCard({ contact, onEdit, onDelete, onPrepareSms })
       </div>
 
       <div className="grid grid-cols-2 gap-2.5 pt-1">
-        <a
-          href={telHref || '#'}
-          className="min-h-12 px-4 rounded-full bg-[#244D3B] hover:bg-[#1B4332] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
-        >
-          <Phone className="w-4 h-4" aria-hidden="true" />
-          <span>{t('contacts.call')}</span>
-        </a>
+        {autoCalling ? (
+          <a
+            href={telHref || '#'}
+            className="min-h-12 px-4 rounded-full bg-[#244D3B] hover:bg-[#1B4332] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
+          >
+            <Phone className="w-4 h-4" aria-hidden="true" />
+            <span>{t('contacts.call')}</span>
+          </a>
+        ) : (
+          <button
+            type="button"
+            onClick={() =>
+              requestCall({
+                name: contact.name,
+                phone: contact.phone,
+                isDemo,
+              })
+            }
+            className="min-h-12 px-4 rounded-full bg-[#244D3B] hover:bg-[#1B4332] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer transition-colors"
+          >
+            <Phone className="w-4 h-4" aria-hidden="true" />
+            <span>{t('contacts.call')}</span>
+          </button>
+        )}
         <button
           type="button"
           onClick={() => onPrepareSms(contact)}

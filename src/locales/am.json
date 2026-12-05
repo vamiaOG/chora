@@ -70,6 +70,7 @@
   },
   "nav": {
     "dashboard": "መነሻ",
+    "settings": "ቅንብሮች",
     "emergency": "አስቸኳይ እርዳታ",
     "exit": "ውጣ",
     "exitAria": "ወደ መደበኛ የእንቆቅልሽ ገጽ በፍጥነት ውጣ (Escape)"
@@ -323,5 +324,36 @@
     "unsupported": "ድምፅ ማንበብ በዚህ አሳሽ ውስጥ አይደገፍም።",
     "noVoiceForLang": "ለዚህ ቋንቋ የመሣሪያ ድምፅ አልተገኘም፤ ንባቡ ትክክል ላይሆን ወይም ከመስመር ውጭ ላይሰራ ይችላል።",
     "networkNote": "ማሳሰቢያ፡ አንዳንድ የመሣሪያ ድምፆች እንደ ስልክዎ ወይም አሳሽዎ የኢንተርኔት ግንኙነት ሊፈልጉ ይችላሉ።"
+  },
+  "settings": {
+    "title": "ቅንብሮች",
+    "subtitle": "በዚህ መሣሪያ ላይ አማራጭ የPIN ጥበቃን እና የመደወያ ምርጫዎችን ያስተዳድሩ።",
+    "pinProtectionLabel": "የPIN ጥበቃ",
+    "pinProtectionDesc": "በነባሪነት ጠፍቷል። ሲበራ እንቆቅልሹን ከጨረሱ በኋላ ባለ 4-አሃዝ PIN ይጠየቃል።",
+    "pinDemoNotice": "የማሳያ ደረጃ ጥበቃ ብቻ – የምርት ደረጃ የደህንነት ማረጋገጫ አይደለም። በመሣሪያው ላይ እንደ salted SHA-256 hash ብቻ ይቀመጣል፤ በግልጽ ጽሑፍ አይቀመጥም ወይም ወደ ውጭ አይላክም።",
+    "createPinTitle": "ባለ 4-አሃዝ PIN ይፍጠሩ",
+    "currentPinLabel": "የአሁኑ ባለ 4-አሃዝ PIN",
+    "newPinLabel": "አዲስ ባለ 4-አሃዝ PIN",
+    "confirmPinLabel": "ባለ 4-አሃዝ PIN ያረጋግጡ",
+    "savePinButton": "PIN አስቀምጥ",
+    "changePinButton": "PIN ቀይር",
+    "disablePinButton": "PIN አጥፋ",
+    "confirmDisablePin": "አረጋግጥ እና PIN አጥፋ",
+    "pinLengthError": "እባክዎ ባለ 4-አሃዝ ቁጥር PIN ያስገቡ።",
+    "pinReservedError": "0000 የተያዘ ነው። እባክዎ ሌላ ባለ 4-አሃዝ PIN ይምረጡ።",
+    "pinMismatchError": "PINዎቹ አይዛመዱም። እባክዎ አንድ ዓይነት ባለ 4-አሃዝ PIN ሁለት ጊዜ ያስገቡ።",
+    "pinIncorrectError": "የአሁኑ PIN ትክክል አይደለም።",
+    "pinEnabledSuccess": "የPIN ጥበቃ አሁን በርቷል።",
+    "pinChangedSuccess": "PINዎ ተዘምኗል።",
+    "pinDisabledSuccess": "የPIN ጥበቃ አሁን ጠፍቷል።",
+    "autoCallingLabel": "ራስ-ሰር መደወል",
+    "autoCallingDesc": "በነባሪነት ጠፍቷል። ለሚታመኑ እውቂያዎች፣ የማሳያ እውቂያዎች እና የአስቸኳይ መስመሮች ይሠራል።",
+    "autoCallingOffNote": "ሲጠፋ ደውልን መጫን የስልክ መተግበሪያውን ከመክፈቱ በፊት የእውቂያውን ስም እና ቁጥር የሚያሳይ የማረጋገጫ መስኮት ያሳያል።",
+    "autoCallingOnNote": "ሲበራ ደውልን መጫን ያለ ተጨማሪ የመተግበሪያ ማረጋገጫ ወዲያውኑ የስልክ መደወያውን (tel:) ይከፍታል።"
+  },
+  "callConfirm": {
+    "title": "የስልክ ጥሪን አረጋግጥ",
+    "notice": "ማረጋገጥ የመሣሪያዎን የስልክ መተግበሪያ (tel:) ይከፍታል። መሣሪያዎ ማረጋገጫ ሊጠይቅ ይችላል፤ የስልክ መተግበሪያውን መክፈት ጥሪው መጠናቀቁን አያረጋግጥም።",
+    "confirm": "የስልክ መተግበሪያ ክፈት"
   }
 }

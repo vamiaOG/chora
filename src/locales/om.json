@@ -70,6 +70,7 @@
   },
   "nav": {
     "dashboard": "Fuula Duraa",
+    "settings": "Qindaa'ina",
     "emergency": "Gargaarsa Hatattamaa",
     "exit": "Ba'i",
     "exitAria": "Battalumatti gara fuula pazilii idileetti ba'i (Escape)"
@@ -323,5 +324,36 @@
     "unsupported": "Sagaleen dubbisuun biraawuzarii kana keessatti hin deeggaramu.",
     "noVoiceForLang": "Afaan kanaaf sagaleen meeshaa hin argamne; dubbisuun sirrii ta'uu dhiisuu yookiin toora ala hojjechuu dhiisuu danda'a.",
     "networkNote": "Hubachiisa: Sagaleen meeshaa tokko tokko akkaataa bilbilaa yookiin biraawuzariitiin intarneetii barbaaduu danda'a."
+  },
+  "settings": {
+    "title": "Qindaa'ina",
+    "subtitle": "Eegumsa seensaa filannoo fi haala bilbilaa meeshaa kana irratti too'adhu.",
+    "pinProtectionLabel": "Eegumsa PIN",
+    "pinProtectionDesc": "Durtii irratti cufamaa dha. Yoo baname pazilii erga xumurtee booda PIN dijiitii 4 gaafatama.",
+    "pinDemoNotice": "Eegumsa sadarkaa agarsiisaa qofa — mirkaneessa dhugaa miti. Meeshaa kana irratti salted SHA-256 hash ta'ee qofa olkaa'ama; barreeffama ifaatiin hin kuufamu, hin ergamus.",
+    "createPinTitle": "PIN dijiitii 4 uumi",
+    "currentPinLabel": "PIN dijiitii 4 ammaa",
+    "newPinLabel": "PIN dijiitii 4 haaraa",
+    "confirmPinLabel": "PIN dijiitii 4 mirkaneessi",
+    "savePinButton": "PIN Olkaa'i",
+    "changePinButton": "PIN Jijjiiri",
+    "disablePinButton": "PIN Cufi",
+    "confirmDisablePin": "Mirkaneessi & PIN Cufi",
+    "pinLengthError": "Maaloo PIN lakkoofsa dijiitii 4 galchi.",
+    "pinReservedError": "0000 qabameera. Maaloo PIN dijiitii 4 biraa filadhu.",
+    "pinMismatchError": "PINn wal hin simne. Maaloo PIN dijiitii 4 walfakkaatu si'a lama galchi.",
+    "pinIncorrectError": "PINn ammaa sirrii miti.",
+    "pinEnabledSuccess": "Eegumsi PIN amma banameera.",
+    "pinChangedSuccess": "PINn kee haaromfameera.",
+    "pinDisabledSuccess": "Eegumsi PIN amma cufameera.",
+    "autoCallingLabel": "Bilbila Ofumaan",
+    "autoCallingDesc": "Durtii irratti cufamaa dha. Namoota amanamoo, quunnamtii agarsiisaa fi sararoota hatattamaa irratti hojjeta.",
+    "autoCallingOffNote": "Yoo CUFE ta'e, Bilbili cuqaasuun appii bilbilaa banuun dura maqaa fi lakkoofsa quunnamtii agarsiisuun mirkaneessa gaafata.",
+    "autoCallingOnNote": "Yoo BANE ta'e, Bilbili cuqaasuun mirkaneessa dabalataa appii malee battalumatti appii bilbilaa (tel:) bana."
+  },
+  "callConfirm": {
+    "title": "Bilbila Mirkaneessi",
+    "notice": "Mirkaneessuun appii bilbilaa meeshaa keetii (tel:) bana. Meeshaan kee mirkaneessa gaafachuu danda'a; appii bilbilaa banuun bilbilli raawwatamuu isaa hin mirkaneessu.",
+    "confirm": "Appii Bilbilaa Bani"
   }
 }

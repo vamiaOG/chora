@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
-import { PhoneCall, Home, Wifi, WifiOff } from 'lucide-react';
+import { PhoneCall, Home, Wifi, WifiOff, Settings as SettingsIcon } from 'lucide-react';
 import { LanguageProvider, useLanguage } from './context/LanguageContext';
+import { SettingsProvider, useSettings } from './context/SettingsContext';
 import { performQuickExit } from './utils/privacyUtils';
 import SlidingPuzzle from './components/SlidingPuzzle';
 import PinScreen from './components/PinScreen';
@@ -12,6 +13,7 @@ import FindHelp from './components/FindHelp';
 import Record from './components/Record';
 import Learn from './components/Learn';
 import EmergencyAccess from './components/EmergencyAccess';
+import Settings from './components/Settings';
 import LanguageSelector from './components/LanguageSelector';
 import ExitButton from './components/ExitButton';
 import { LotusEmblem } from './components/BotanicalArtwork';
@@ -23,6 +25,7 @@ const VALID_VIEWS = new Set([
   'record',
   'learn',
   'emergency',
+  'settings',
 ]);
 
 function readHashView() {
@@ -33,10 +36,10 @@ function readHashView() {
 
 function AppShell() {
   const { t } = useLanguage();
+  const { pinEnabled, verifyCurrentPin } = useSettings();
   // 'puzzle' | 'pin' | 'safe' | 'account' | 'unlocked'
   const [stage, setStage] = useState('puzzle');
   const [activeView, setActiveView] = useState('dashboard');
-  const [sessionPin, setSessionPin] = useState('1234');
   const [isOnline, setIsOnline] = useState(() =>
     typeof navigator !== 'undefined' ? navigator.onLine : true
   );
@@ -48,7 +51,6 @@ function AppShell() {
   const clearSessionData = useCallback(() => {
     setContacts([]);
     setSafetyPlan({});
-    setSessionPin('1234');
     setActiveView('dashboard');
   }, []);
 
@@ -64,6 +66,10 @@ function AppShell() {
       window.scrollTo(0, 0);
     }
   }, []);
+
+  const handlePuzzleComplete = useCallback(() => {
+    setStage(pinEnabled ? 'pin' : 'account');
+  }, [pinEnabled]);
 
   // Online / offline status listener
   useEffect(() => {
@@ -110,13 +116,13 @@ function AppShell() {
   }, [clearSessionData]);
 
   if (stage === 'puzzle') {
-    return <SlidingPuzzle onRevealPin={() => setStage('pin')} />;
+    return <SlidingPuzzle onCompletePuzzle={handlePuzzleComplete} />;
   }
 
   if (stage === 'pin') {
     return (
       <PinScreen
-        expectedPin={sessionPin}
+        onVerifyPin={verifyCurrentPin}
         onUnlock={() => setStage('account')}
         onSafeMode={() => setStage('safe')}
         onCancel={() => setStage('puzzle')}
@@ -136,8 +142,6 @@ function AppShell() {
           navigateTo('dashboard');
         }}
         onQuickExit={handleQuickExit}
-        sessionPin={sessionPin}
-        onUpdateSessionPin={setSessionPin}
       />
     );
   }
@@ -146,14 +150,14 @@ function AppShell() {
 
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#1F2937] flex flex-col overflow-x-hidden">
-      {/* Persistent Top Bar matching reference (Brand left, Language + Exit pills right) */}
+      {/* Persistent Top Bar on all unlocked screens (includes Settings, Language, Exit) */}
       <header className="sticky top-0 z-20 bg-white/95 backdrop-blur-sm border-b border-[#E2EAE3] px-4 py-2.5">
-        <div className="w-full max-w-[680px] mx-auto flex items-center justify-between gap-2">
+        <div className="w-full max-w-[680px] mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
             <button
               type="button"
               onClick={() => navigateTo('dashboard')}
-              className="inline-flex items-center gap-2 min-h-12 pr-2 rounded-full cursor-pointer"
+              className="inline-flex items-center gap-2 min-h-12 pr-1 rounded-full cursor-pointer"
             >
               <LotusEmblem className="w-8 h-8 shrink-0" />
               <span className="text-lg font-bold text-[#1B4332] tracking-tight">
@@ -161,7 +165,7 @@ function AppShell() {
               </span>
             </button>
             <span
-              className={`hidden xs:inline-flex sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold border ${
+              className={`hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold border ${
                 isOnline
                   ? 'bg-[#EDF5EE] border-[#CFE3D2] text-[#1B4332]'
                   : 'bg-[#FEF3C7] border-[#D97706]/40 text-[#1F2937]'
@@ -176,7 +180,20 @@ function AppShell() {
             </span>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => navigateTo('settings')}
+              aria-current={activeView === 'settings' ? 'page' : undefined}
+              className={`min-h-12 px-3 sm:px-4 rounded-full border text-sm font-semibold inline-flex items-center gap-1.5 cursor-pointer transition-colors ${
+                activeView === 'settings'
+                  ? 'border-[#244D3B] bg-[#244D3B] text-white'
+                  : 'border-[#D4E0D7] bg-white hover:bg-[#EDF5EE] text-[#1B4332]'
+              }`}
+            >
+              <SettingsIcon className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{t('nav.settings')}</span>
+            </button>
             <LanguageSelector />
             <ExitButton onExit={handleQuickExit} />
           </div>
@@ -220,9 +237,12 @@ function AppShell() {
         {activeView === 'emergency' && (
           <EmergencyAccess onBack={() => navigateTo('dashboard')} />
         )}
+        {activeView === 'settings' && (
+          <Settings onBack={() => navigateTo('dashboard')} />
+        )}
       </main>
 
-      {/* Sticky Bottom Bar on Sub-Views so Emergency Access is always 1 tap away */}
+      {/* Sticky Bottom Bar on Sub-Views so Emergency Access & Home are 1 tap away */}
       {!isDashboard && (
         <nav
           aria-label="Primary navigation"
@@ -261,7 +281,9 @@ function AppShell() {
 export default function App() {
   return (
     <LanguageProvider>
-      <AppShell />
+      <SettingsProvider>
+        <AppShell />
+      </SettingsProvider>
     </LanguageProvider>
   );
 }

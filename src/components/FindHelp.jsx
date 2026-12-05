@@ -155,14 +155,9 @@ export default function FindHelp({ onBack }) {
         </div>
       </div>
 
-      {/* Illustrative Fictional Map */}
+      {/* Illustrative Map */}
       <section className="bg-white border border-[#E5E0D5] rounded-2xl p-4 space-y-2">
-        <div className="flex items-center justify-between gap-2">
-          <h2 className="text-sm font-bold text-[#1F2937]">{t('findHelp.mapTitle')}</h2>
-          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#FEF3C7] text-[#1F2937]">
-            {t('app.demoBadge')}
-          </span>
-        </div>
+        <h2 className="text-sm font-bold text-[#1F2937]">{t('findHelp.mapTitle')}</h2>
         <div className="rounded-xl bg-[#FAF8F5] border border-[#E5E0D5] overflow-hidden">
           <svg
             viewBox="0 0 100 90"
@@ -173,8 +168,8 @@ export default function FindHelp({ onBack }) {
             <rect width="100" height="90" fill="#F3EFE8" />
             <path d="M 10 20 Q 50 15 90 35" stroke="#D1C9BA" strokeWidth="1.5" fill="none" />
             <path d="M 20 75 Q 55 50 80 15" stroke="#D1C9BA" strokeWidth="1.5" fill="none" />
-            <text x="5" y="10" fontSize="4.2" fontWeight="700" fill="#B45309">
-              DEMO DATA – NOT REAL LOCATIONS
+            <text x="5" y="10" fontSize="4.2" fontWeight="700" fill="#4B5563">
+              Illustrative sample locations only
             </text>
             {filtered.map((fac, idx) => (
               <g

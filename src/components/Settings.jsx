@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowLeft, Lock, PhoneCall, ShieldAlert, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, Lock, PhoneCall, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useSettings } from '../context/SettingsContext';
 
@@ -157,11 +157,6 @@ export default function Settings({ onBack }) {
               }`}
             />
           </button>
-        </div>
-
-        <div className="flex items-start gap-2 text-xs text-[#1F2937] bg-[#FEF3C7]/70 p-3 rounded-xl leading-relaxed">
-          <ShieldAlert className="w-4 h-4 text-[#B45309] shrink-0 mt-0.5" aria-hidden="true" />
-          <span>{t('settings.pinDemoNotice')}</span>
         </div>
 
         {pinStatus && (
@@ -424,10 +419,6 @@ export default function Settings({ onBack }) {
             />
           </button>
         </div>
-
-        <p className="text-xs text-[#4B5563] bg-[#F7FAF7] border border-[#DFECE1] p-3 rounded-xl leading-relaxed">
-          {autoCalling ? t('settings.autoCallingOnNote') : t('settings.autoCallingOffNote')}
-        </p>
       </section>
     </div>
   );

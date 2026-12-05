@@ -46,7 +46,7 @@ export default function PinScreen({ onVerifyPin, onUnlock, onSafeMode, onCancel 
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#1F2937] flex flex-col items-center justify-center px-4 py-8">
       <main className="w-full max-w-[380px] bg-white border border-[#E5E0D5] rounded-2xl shadow-sm p-6">
-        <div className="flex items-center justify-between mb-4">
+        <div className="flex items-center justify-start mb-4">
           <button
             type="button"
             onClick={onCancel}
@@ -55,9 +55,6 @@ export default function PinScreen({ onVerifyPin, onUnlock, onSafeMode, onCancel 
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             <span>{t('app.back')}</span>
           </button>
-          <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#FEF3C7] text-[#1F2937]">
-            {t('app.demoBadge')}
-          </span>
         </div>
 
         <div className="text-center mb-6">
@@ -120,8 +117,6 @@ export default function PinScreen({ onVerifyPin, onUnlock, onSafeMode, onCancel 
             <Delete className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
-
-        <p className="text-xs text-[#6B7280] text-center mt-5">{t('pin.demoDisclaimer')}</p>
       </main>
     </div>
   );

@@ -4,10 +4,10 @@
     "brandName": "chora",
     "online": "Online",
     "offline": "Offline",
-    "demoBadge": "DEMO",
-    "simulatedBadge": "SIMULATED",
-    "notConnectedBadge": "NOT CONNECTED",
-    "notRealService": "DEMO DATA – NOT A REAL SERVICE",
+    "demoBadge": "Sample",
+    "simulatedBadge": "Session Only",
+    "notConnectedBadge": "Offline",
+    "notRealService": "Sample Listing – Not a Real Facility",
     "back": "Back",
     "close": "Close",
     "cancel": "Cancel",
@@ -17,7 +17,7 @@
     "search": "Search",
     "skip": "Skip",
     "languageLabel": "Language",
-    "privacyNote": "Designed to minimize traces and keep information on this device during the session. Nothing is sent to developers or stored in browser storage.",
+    "privacyNote": "Designed to minimize traces and keep information on this device during the session.",
     "historyNotice": "Phone calls and SMS messages opened from your device may still appear in your device call log, messaging app, and to the recipient."
   },
   "puzzle": {
@@ -33,11 +33,11 @@
   },
   "pin": {
     "title": "Enter Code",
-    "subtitle": "Enter a 4-digit code to continue.",
+    "subtitle": "Enter your 4-digit PIN to continue.",
     "clear": "Clear",
     "backspace": "Delete",
     "submit": "Continue",
-    "demoDisclaimer": "Demonstration-level protection only — not production-grade authentication."
+    "demoDisclaimer": ""
   },
   "safeMode": {
     "title": "Daily Scratchpad",
@@ -50,23 +50,23 @@
     "returnToPuzzle": "Return to Number Puzzle"
   },
   "account": {
-    "title": "Session Access",
-    "subtitle": "Continue immediately as a guest or try the demonstration sign-in screens.",
+    "title": "Welcome",
+    "subtitle": "Continue right away as a guest, or sign in for this session.",
     "guestButton": "Continue as Guest",
     "guestDescription": "Full access to all features right away. No account or personal details needed.",
-    "loginButton": "Login (Demo)",
-    "registerButton": "Register (Demo)",
-    "demoNotice": "Registration and login are simulated demonstrations only. No real passwords are collected and no account data is saved.",
-    "demoUsernameLabel": "Display name (demo only)",
+    "loginButton": "Login",
+    "registerButton": "Register",
+    "demoNotice": "",
+    "demoUsernameLabel": "Display name (optional)",
     "demoUsernamePlaceholder": "Optional nickname",
-    "demoPasscodeLabel": "Demo code (not a real password)",
-    "demoPasscodePlaceholder": "Any temporary text",
-    "enterDemo": "Continue (Demo)",
-    "customPinTitle": "Demo PIN Settings (Session Only)",
-    "customPinDescription": "Default demo PINs: 1234 opens the app, 0000 opens Safe Mode. You can set a temporary session PIN below (resets when you exit).",
+    "demoPasscodeLabel": "Passcode",
+    "demoPasscodePlaceholder": "Enter passcode",
+    "enterDemo": "Continue",
+    "customPinTitle": "PIN Settings",
+    "customPinDescription": "",
     "customPinPlaceholder": "4 digits",
-    "updatePin": "Set Session PIN",
-    "pinUpdated": "Temporary session PIN updated."
+    "updatePin": "Save PIN",
+    "pinUpdated": "PIN updated."
   },
   "nav": {
     "dashboard": "Home",
@@ -88,11 +88,11 @@
       },
       "findHelp": {
         "title": "Find Help",
-        "subtitle": "Browse demo support listings"
+        "subtitle": "Browse sample support listings"
       },
       "record": {
         "title": "Record",
-        "subtitle": "Simulated private note demo"
+        "subtitle": "Keep a private note"
       },
       "learn": {
         "title": "Learn",
@@ -119,10 +119,10 @@
     "saveChanges": "Save Changes",
     "validationError": "Please enter both a name and a valid phone number.",
     "emptyState": "No trusted contacts added in this session yet.",
-    "yourContactsHeading": "Your Session Contacts",
-    "demoBadge": "DEMO DATA",
-    "demoContactsHeading": "Sample Contacts (DEMO DATA)",
-    "demoContactsNote": "Fictional demonstration contacts using placeholder demonstration numbers. You can use Call and Send SMS to test opening your phone dialer or preparing a message.",
+    "yourContactsHeading": "Your Contacts",
+    "demoBadge": "Sample",
+    "demoContactsHeading": "Sample Contacts",
+    "demoContactsNote": "Placeholder numbers for trying Call and SMS.",
     "call": "Call",
     "sendSms": "Send SMS",
     "callNotice": "Tapping Call opens your device phone app. A call only happens if you place it there."
@@ -144,29 +144,29 @@
     "applyLocation": "Update message text",
     "previewLabel": "Review and edit message before opening your SMS app",
     "openSmsApp": "Open Messaging App",
-    "smsHonesty": "No message is sent automatically. You must press Send inside your messaging app. Sending an SMS requires cellular service.",
+    "smsHonesty": "No message is sent automatically. Press Send inside your messaging app (requires cellular service).",
     "templateWithoutLocation": "I may need help. Please contact me as soon as possible. Please call or message me.",
     "templateWithLocation": "I may need help. Please contact me as soon as possible.\n\nMy current location is near {location}."
   },
   "findHelp": {
     "title": "Find Help",
-    "demoBanner": "DEMO DATA – NOT A REAL SERVICE. All organizations, locations, and numbers below are fictional examples and are not verified or active.",
-    "searchPlaceholder": "Search fictional examples...",
-    "areaLabel": "Filter by area (manual selection)",
+    "demoBanner": "These listings are illustrative examples only and do not represent real or active support services.",
+    "searchPlaceholder": "Search listings...",
+    "areaLabel": "Filter by area",
     "categoryLabel": "Filter by category",
-    "mapTitle": "Illustrative Map (Fictional Demonstration Data Only)",
-    "mapCaption": "Schematic layout of fictional example locations. Not real addresses or service providers.",
-    "noResults": "No fictional demo entries match your current filters.",
+    "mapTitle": "Illustrative Map",
+    "mapCaption": "Illustrative layout of sample locations. Not real addresses or service providers.",
+    "noResults": "No listings match your current filters.",
     "viewDetails": "View Details",
-    "servicesHeading": "Demonstration Services",
-    "contactHeading": "Demonstration Contact (Not Functional)",
-    "noCallWarning": "Call and directions links are disabled because these entries are fictional.",
+    "servicesHeading": "Listed Services",
+    "contactHeading": "Sample Contact (Not Active)",
+    "noCallWarning": "Call and directions links are disabled for sample listings.",
     "areas": {
       "all": "All Areas (Skip selection)",
-      "addis_ababa": "Addis Ababa (Fictional)",
-      "adama": "Adama (Fictional)",
-      "hawassa": "Hawassa (Fictional)",
-      "bahir_dar": "Bahir Dar (Fictional)"
+      "addis_ababa": "Addis Ababa (Sample)",
+      "adama": "Adama (Sample)",
+      "hawassa": "Hawassa (Sample)",
+      "bahir_dar": "Bahir Dar (Sample)"
     },
     "categories": {
       "all": "All Categories",
@@ -177,29 +177,29 @@
     }
   },
   "record": {
-    "title": "Record (Simulated Demo)",
-    "simulatedBanner": "SIMULATED DEMONSTRATION ONLY. No microphone, camera, or file upload is used. Nothing is recorded, saved, or uploaded.",
-    "startSimulated": "Start Simulated Timer",
-    "stopSimulated": "Stop Simulation",
-    "statusIdle": "Simulation ready (no permissions requested)",
-    "statusRunning": "Simulating active timer — no real audio or video is captured",
-    "noteLabel": "Simulated Draft Note (Session Memory Only)",
-    "notePlaceholder": "Try typing a temporary note to test the interface...",
-    "addDemoEntry": "Preview Simulated Entry",
-    "clearSessionEntries": "Clear Session Previews",
-    "examplesHeading": "Synthetic Demonstration Examples",
-    "syntheticTag": "SYNTHETIC DEMO DATA",
+    "title": "Record",
+    "simulatedBanner": "Write temporary notes for this session. Notes clear when you exit; audio recording is not active.",
+    "startSimulated": "Start Timer",
+    "stopSimulated": "Stop Timer",
+    "statusIdle": "Ready",
+    "statusRunning": "Timer running — no audio or video is captured",
+    "noteLabel": "Private Note (Session Only)",
+    "notePlaceholder": "Write a private note for this session...",
+    "addDemoEntry": "Save Session Note",
+    "clearSessionEntries": "Clear Notes",
+    "examplesHeading": "Sample Entries",
+    "syntheticTag": "Sample",
     "examples": {
-      "oneTitle": "Example Timeline Note (Fictional)",
-      "oneBody": "Sample illustration showing how a brief date and reminder might look in a journal interface.",
-      "twoTitle": "Example Voice Memo Placeholder (Fictional)",
-      "twoBody": "00:42 — Placeholder demonstration label. No audio file exists."
+      "oneTitle": "Sample Note",
+      "oneBody": "Example showing how a brief note appears in your session list.",
+      "twoTitle": "Sample Voice Entry",
+      "twoBody": "00:42 — Sample duration label. No audio file is saved."
     }
   },
   "learn": {
     "title": "Learn & Plan",
     "subtitle": "Short, clear guides available offline.",
-    "draftNotice": "English source content.",
+    "draftNotice": "",
     "paths": {
       "helpNow": {
         "title": "I need help now",
@@ -241,7 +241,7 @@
         "title": "Find a facility",
         "summary": "Planning how to locate real local services safely.",
         "points": [
-          "The Find Help tab in this MVP contains fictional demo listings only.",
+          "The Find Help section shows sample listings only.",
           "For real services, confirm hours and locations through trusted local networks.",
           "Plan transport or a safe meeting spot ahead of time when possible."
         ]
@@ -255,7 +255,7 @@
       "I need information about medical or legal support in my area.",
       "Please check on me later today if you do not hear from me."
     ],
-    "safetyPlanTitle": "Personal Safety Plan (Memory Only)",
+    "safetyPlanTitle": "Personal Safety Plan (Session Only)",
     "safetyPlanSubtitle": "Optional checklist kept in memory only. Nothing is saved or shared.",
     "safetyPlanItems": {
       "saferPlace": "Think of a safer place I can go nearby (neighbor, relative, public office).",
@@ -263,7 +263,7 @@
       "essentials": "Keep key items in mind (phone charger, ID, small amount of cash, medicine).",
       "codeWord": "Agree on a simple everyday word with a friend to signal I need a call."
     },
-    "assistantOpen": "Open Scripted Helper (Demo)"
+    "assistantOpen": "Open Guided Helper"
   },
   "emergency": {
     "title": "Emergency Help",
@@ -298,9 +298,9 @@
     }
   },
   "assistant": {
-    "title": "Scripted Assistant (Demo)",
-    "disclaimer": "SCRIPTED DEMONSTRATION ASSISTANT – NOT AI, NOT A COUNSELOR, NOT CONNECTED. Predefined calm responses only.",
-    "prompt": "Choose a topic below or type a short word to see a scripted guide:",
+    "title": "Guided Helper",
+    "disclaimer": "Choose a topic or type a word for quick guidance. This helper shares general tips and does not replace professional support.",
+    "prompt": "Choose a topic below or type a word:",
     "inputPlaceholder": "Type a word (e.g. help, legal, medical)...",
     "send": "Show Guide",
     "quickTopics": {
@@ -314,9 +314,9 @@
       "urgent": "If you need immediate help, please review the emergency numbers below. You decide whether to place a call.",
       "talk": "Reaching out can start with one small step. Look at 'Words I Can Say' in Learn for short, calm phrases.",
       "contacts": "In Trusted Contacts, you can add someone manually and prepare an SMS. Nothing is sent unless you press Send in your SMS app.",
-      "privacy": "This demo keeps everything in temporary memory during your visit and clears it when you tap Exit."
+      "privacy": "Your information stays on this device during your visit and clears when you tap Exit."
     },
-    "urgentMatchBanner": "Urgent keyword detected — Emergency numbers are shown below. This is simple keyword matching, not an assessment."
+    "urgentMatchBanner": "Emergency numbers are shown below so you can call if needed."
   },
   "readAloud": {
     "listen": "Read Aloud",
@@ -327,10 +327,10 @@
   },
   "settings": {
     "title": "Settings",
-    "subtitle": "Control optional access protection and calling preferences on this device.",
+    "subtitle": "Manage optional access protection and calling preferences on this device.",
     "pinProtectionLabel": "PIN Protection",
-    "pinProtectionDesc": "Off by default. When enabled, a 4-digit PIN is required after completing the puzzle.",
-    "pinDemoNotice": "Demonstration-level protection only — not production-grade authentication. Stored locally on this device as a salted SHA-256 hash; never stored in plain text or sent anywhere.",
+    "pinProtectionDesc": "Off by default. When enabled, requires your 4-digit PIN after completing the puzzle. Saved only on this device.",
+    "pinDemoNotice": "",
     "createPinTitle": "Create a 4-digit PIN",
     "currentPinLabel": "Current 4-digit PIN",
     "newPinLabel": "New 4-digit PIN",
@@ -347,13 +347,13 @@
     "pinChangedSuccess": "Your PIN has been updated.",
     "pinDisabledSuccess": "PIN Protection is now OFF.",
     "autoCallingLabel": "Automatic Calling",
-    "autoCallingDesc": "Off by default. Applies to trusted contacts, demo contacts, and emergency hotlines.",
-    "autoCallingOffNote": "When OFF, tapping Call displays a confirmation dialog with the contact's name and number before opening your phone app.",
-    "autoCallingOnNote": "When ON, tapping Call immediately opens your device's phone app (tel:) without an extra app confirmation dialog. Calls still depend on your device dialer."
+    "autoCallingDesc": "Off by default. When off, asks to confirm before opening your phone app. Applies to all contacts and hotlines.",
+    "autoCallingOffNote": "",
+    "autoCallingOnNote": ""
   },
   "callConfirm": {
     "title": "Confirm Phone Call",
-    "notice": "Confirming opens your device's phone application (tel:). Your device may ask to confirm, and opening the phone app does not guarantee a call was completed.",
+    "notice": "Confirming opens your device's phone application (tel:). Opening the phone app does not guarantee a call was completed.",
     "confirm": "Open Phone App"
   }
 }

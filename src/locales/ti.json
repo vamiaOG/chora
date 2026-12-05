@@ -4,10 +4,10 @@
     "brandName": "chora",
     "online": "ኣብ መስመር",
     "offline": "ካብ መስመር ወጻኢ",
-    "demoBadge": "መርኣዪ (DEMO)",
-    "simulatedBadge": "ዝተመሰለ (SIMULATED)",
-    "notConnectedBadge": "ዘይተራኸበ (NOT CONNECTED)",
-    "notRealService": "ናይ መርኣዪ ሓበሬታ – ሓቀኛ ኣገልግሎት ኣይኮነን",
+    "demoBadge": "ናሙና",
+    "simulatedBadge": "ንዚ እዋን",
+    "notConnectedBadge": "ካብ መስመር ወጻኢ",
+    "notRealService": "ናሙና ዝርዝር – ሓቀኛ ትካል ኣይኮነን",
     "back": "ተመለስ",
     "close": "ዕጸው",
     "cancel": "ስረዝ",
@@ -17,7 +17,7 @@
     "search": "ድለ",
     "skip": "ዝለል",
     "languageLabel": "ቋንቋ",
-    "privacyNote": "ኣብዚ እዋን ኣጠቓቕማ ሓበሬታ ኣብዚ መሳርሒ ጥራይ ንምዕቃብ ዝተዳለወ እዩ። ናብ ኣዳለውቲ ዝስደድ ወይ ኣብ መኽዘን መርበብ ዝዕቀብ የለን።",
+    "privacyNote": "ኣብዚ እዋን ኣጠቓቕማ ሓበሬታ ኣብዚ መሳርሒ ጥራይ ንምዕቃብ ዝተዳለወ እዩ።",
     "historyNotice": "ብመሳርሒኹም ዝኽፈቱ ጻውዒታትን መልእኽቲ SMSን ኣብ መዝገብ ጻውዒት፣ ናይ መልእኽቲ ኣፕን ኣብ ተቐባልን ክርኣዩ ይኽእሉ እዮም።"
   },
   "puzzle": {
@@ -33,11 +33,11 @@
   },
   "pin": {
     "title": "ኮድ ኣእቱ",
-    "subtitle": "ንምቕጻል 4 ኣሃዝ ኮድ ኣእቱ።",
+    "subtitle": "ንምቕጻል 4-ኣሃዝ PIN ኣእቱ።",
     "clear": "ኣጽሪ",
     "backspace": "ደምስስ",
     "submit": "ቀጽል",
-    "demoDisclaimer": "ናይ መርኣዪ መእተዊ ጥራይ — ናይ ሓቂ ድሕነት ኣይኮነን።"
+    "demoDisclaimer": ""
   },
   "safeMode": {
     "title": "ዕለታዊ መዘኻኸሪ",
@@ -50,23 +50,23 @@
     "returnToPuzzle": "ናብ ሕንቅልቅል ቁጽሪ ተመለስ"
   },
   "account": {
-    "title": "መእተዊ እዋን",
-    "subtitle": "ከም ጋሻ ብቐጥታ ቀጽል ወይ ናይ መርኣዪ ገጻት ፈትን።",
+    "title": "እንቋዕ ብደሓን መጻእኩም",
+    "subtitle": "ከም ጋሻ ብቐጥታ ቀጽል ወይ ንዚ እዋን እቶ።",
     "guestButton": "ከም ጋሻ ቀጽል",
-    "guestDescription": "ብዘይ ምዝገባ ኩሎም ቀንዲ ኣገልግሎታት ብቐጥታ ተጠቀም።",
-    "loginButton": "እቶ (መርኣዪ)",
-    "registerButton": "ተመዝገብ (መርኣዪ)",
-    "demoNotice": "ምዝገባን መእተውን ናይ መርኣዪ ምሳሌታት ጥራይ እዮም። ሓቀኛ መሕለፊ ቃል ኣይእከብን ወይ ኣይዕቀብን።",
-    "demoUsernameLabel": "ስም መጸውዒ (ንመርኣዪ ጥራይ)",
+    "guestDescription": "ብዘይ ሕሳብ ኩሎም ቀንዲ ኣገልግሎታት ብቐጥታ ተጠቀም።",
+    "loginButton": "እቶ",
+    "registerButton": "ተመዝገብ",
+    "demoNotice": "",
+    "demoUsernameLabel": "ስም መጸውዒ (ኣማራጺ)",
     "demoUsernamePlaceholder": "ኣማራጺ ስም",
-    "demoPasscodeLabel": "ናይ መርኣዪ ኮድ (ሓቀኛ መሕለፊ ቃል ኣይኮነን)",
-    "demoPasscodePlaceholder": "ግዜያዊ ጽሑፍ",
-    "enterDemo": "ቀጽል (መርኣዪ)",
-    "customPinTitle": "ናይ መርኣዪ PIN ምምዕርራይ (ንዚ እዋን ጥራይ)",
-    "customPinDescription": "ቀዳማይ ናይ መርኣዪ ኮድ፡ 1234 ነቲ ኣፕ ይኸፍት፣ 0000 ናብ ውሑስ ገጽ ይወስድ። ኣብ ታሕቲ ግዜያዊ ኮድ ክትቅይር ትኽእል።",
+    "demoPasscodeLabel": "ኮድ መእተዊ",
+    "demoPasscodePlaceholder": "ኮድ ኣእቱ",
+    "enterDemo": "ቀጽል",
+    "customPinTitle": "ምምዕርራይ PIN",
+    "customPinDescription": "",
     "customPinPlaceholder": "4 ኣሃዛት",
-    "updatePin": "ግዜያዊ PIN ኣቐምጥ",
-    "pinUpdated": "ግዜያዊ PIN ተቐይሩ ኣሎ።"
+    "updatePin": "PIN ዓቅብ",
+    "pinUpdated": "PIN ተሓዲሱ ኣሎ።"
   },
   "nav": {
     "dashboard": "መበገሲ",
@@ -88,11 +88,11 @@
       },
       "findHelp": {
         "title": "ሓገዝ ድለ",
-        "subtitle": "ናይ መርኣዪ ትካላት ዝርዝር ርኣይ"
+        "subtitle": "ናሙና ዝርዝራት ደገፍ ርኣይ"
       },
       "record": {
         "title": "መዝግብ",
-        "subtitle": "ዝተመሰለ መርኣዪ ውልቃዊ መዘኻኸሪ"
+        "subtitle": "ውልቃዊ መዘኻኸሪ ሓዝ"
       },
       "learn": {
         "title": "ተምሃር",
@@ -119,10 +119,10 @@
     "saveChanges": "ለውጥታት ዓቅብ",
     "validationError": "በጃኻ ስምን ቅኑዕ ቁጽሪ ስልክን ኣእቱ።",
     "emptyState": "ኣብዚ እዋን ገና ዝእመን ሰብ ኣይተወሰኸን።",
-    "yourContactsHeading": "ናይዚ እዋን ሰባትካ",
-    "demoBadge": "DEMO DATA",
-    "demoContactsHeading": "ናይ መርኣዪ ሰባት (DEMO DATA)",
-    "demoContactsNote": "ናይ መርኣዪ ቁጽሪ ስልኪ ዝጥቀሙ ልብ-ወለድ ሰባት። ናይ ስልኪ መደወሊ ወይ ምድላው SMS ንምፍታን ደውልን SMS ስደድን ክትጥቀም ትኽእል።",
+    "yourContactsHeading": "ሰባትካ",
+    "demoBadge": "ናሙና",
+    "demoContactsHeading": "ናሙና ሰባት",
+    "demoContactsNote": "ምድዋልን SMSን ንምፍታን ዝቐረቡ ናሙና ቁጽርታት።",
     "call": "ደውል",
     "sendSms": "SMS ስደድ",
     "callNotice": "ደውል ምጥዋቕ ናይ ስልኪ መደወሊ ኣፕ ይኸፍት። ጻውዒት ዝግበር ኣብኡ ምስ ጠወቕካ ጥራይ እዩ።"
@@ -144,29 +144,29 @@
     "applyLocation": "መልእኽቲ ኣሐድስ",
     "previewLabel": "ኣፕ መልእኽቲ ቅድሚ ምኽፋትካ መልእኽቲ ርኣይን ኣርምን",
     "openSmsApp": "ኣፕ መልእኽቲ ክፈት",
-    "smsHonesty": "ዝኾነ መልእኽቲ ብርእሱ ኣይስደድን። ኣብ ኣፕ መልእኽትኻ 'ስደድ' ክትጥውቕ ኣለካ። ንምስዳድ ናይ ሞባይል ኔትወርክ የድሊ።",
+    "smsHonesty": "ዝኾነ መልእኽቲ ብርእሱ ኣይስደድን። ኣብ ኣፕ መልእኽትኻ 'ስደድ' ጠውቕ (ናይ ሞባይል ኔትወርክ የድሊ)።",
     "templateWithoutLocation": "ሓገዝ የድልየኒ ክኸውን ይኽእል እዩ። በጃኻ ብዝቀልጠፈ ርኸበኒ። በጃኻ ደውለለይ ወይ መልእኽቲ ስደደለይ።",
     "templateWithLocation": "ሓገዝ የድልየኒ ክኸውን ይኽእል እዩ። በጃኻ ብዝቀልጠፈ ርኸበኒ።\n\nሕጂ ዘለኹዎ ቦታ ከባቢ {location} እዩ።"
   },
   "findHelp": {
     "title": "ሓገዝ ድለ",
-    "demoBanner": "DEMO DATA – NOT A REAL SERVICE. ኣብ ታሕቲ ዘለዉ ትካላት፣ ቦታታትን ቁጽርታትን ናይ መርኣዪ ምሳሌታት ጥራይ እዮም፤ ሓቀኛታት ኣይኮኑን።",
-    "searchPlaceholder": "ናይ መርኣዪ ምሳሌታት ድለ...",
-    "areaLabel": "ብከባቢ ፍለ (ብኢድ ምርጫ)",
+    "demoBanner": "እዞም ዝርዝራት ኣብነታት ጥራይ እዮም፤ ሓቀኛ ወይ ንጡፋት ኣገልግሎታት ደገፍ ኣይውክሉን።",
+    "searchPlaceholder": "ዝርዝራት ድለ...",
+    "areaLabel": "ብከባቢ ፍለ",
     "categoryLabel": "ብምድብ ፍለ",
-    "mapTitle": "መብርሂ ካርታ (ናይ መርኣዪ ሓበሬታ ጥራይ)",
-    "mapCaption": "ስእላዊ መርኣዪ ናይ ልብ-ወለድ ቦታታት። ሓቀኛ ኣድራሻታት ኣይኮኑን።",
-    "noResults": "ምስ ምርጫኻ ዝሰማማዕ ናይ መርኣዪ ሓበሬታ የለን።",
+    "mapTitle": "መብርሂ ካርታ",
+    "mapCaption": "ስእላዊ መርኣዪ ናሙና ቦታታት። ሓቀኛ ኣድራሻታት ኣይኮኑን።",
+    "noResults": "ምስ ምርጫኻ ዝሰማማዕ ዝርዝር የለን።",
     "viewDetails": "ዝርዝር ርኣይ",
-    "servicesHeading": "ናይ መርኣዪ ኣገልግሎታት",
-    "contactHeading": "ናይ መርኣዪ ቁጽሪ (ኣይሰርሕን)",
-    "noCallWarning": "እዚ ሓበሬታ ልብ-ወለድ ስለዝኾነ ናይ ምድዋልን ኣንፈትን መተኣሳሰሪታት ተዓጽዮም ኣለዉ።",
+    "servicesHeading": "ዝተዘርዘሩ ኣገልግሎታት",
+    "contactHeading": "ናሙና ቁጽሪ (ኣይሰርሕን)",
+    "noCallWarning": "ንናሙና ዝርዝራት ናይ ምድዋልን ኣንፈትን መተኣሳሰሪታት ተዓጽዮም ኣለዉ።",
     "areas": {
       "all": "ኩሎም ከባቢታት (ዝለል)",
-      "addis_ababa": "ኣዲስ ኣበባ (መርኣዪ)",
-      "adama": "ኣዳማ (መርኣዪ)",
-      "hawassa": "ሃዋሳ (መርኣዪ)",
-      "bahir_dar": "ባህር ዳር (መርኣዪ)"
+      "addis_ababa": "ኣዲስ ኣበባ (ናሙና)",
+      "adama": "ኣዳማ (ናሙና)",
+      "hawassa": "ሃዋሳ (ናሙና)",
+      "bahir_dar": "ባህር ዳር (ናሙና)"
     },
     "categories": {
       "all": "ኩሎም ምድባት",
@@ -177,23 +177,23 @@
     }
   },
   "record": {
-    "title": "መዝግብ (ዝተመሰለ መርኣዪ)",
-    "simulatedBanner": "SIMULATED DEMONSTRATION ONLY. ማይክሮፎን፣ ካሜራ ወይ ምጽዓን ፋይል ኣይጥቀምን። ዝቕዳሕ፣ ዝዕቀብ ወይ ዝስደድ የለን።",
-    "startSimulated": "ዝተመሰለ ቆጻሪ ሰዓት ጀምር",
-    "stopSimulated": "ምምሳል ኣቋርጽ",
-    "statusIdle": "ምምሳል ድሉው እዩ (ፍቓድ ኣይተሓተተን)",
-    "statusRunning": "ቆጻሪ ሰዓት ይመስል ኣሎ — ድምጺ ወይ ቪድዮ ኣይቅዳሕን",
-    "noteLabel": "ዝተመሰለ ረቂቕ መዘኻኸሪ (ኣብዚ እዋን ጥራይ)",
-    "notePlaceholder": "ነዚ ገጽ ንምፍታን ግዜያዊ መዘኻኸሪ ጽሓፍ...",
-    "addDemoEntry": "ዝተመሰለ ምሳሌ ኣርኢ",
-    "clearSessionEntries": "ናይዚ እዋን ምሳሌታት ኣጽሪ",
-    "examplesHeading": "ሰብ-ሰርሖ ናይ መርኣዪ ምሳሌታት",
-    "syntheticTag": "SYNTHETIC DEMO DATA",
+    "title": "መዝግብ",
+    "simulatedBanner": "ንዚ እዋን ግዜያዊ መዘኻኸሪታት ጽሓፍ። ምስ ወጻእካ ይጠፍኡ፤ ምቅዳሕ ድምጺ ኣይተኸፍተን።",
+    "startSimulated": "ቆጻሪ ሰዓት ጀምር",
+    "stopSimulated": "ቆጻሪ ሰዓት ኣቋርጽ",
+    "statusIdle": "ድሉው",
+    "statusRunning": "ቆጻሪ ሰዓት ይሰርሕ ኣሎ — ድምጺ ወይ ቪድዮ ኣይቅዳሕን",
+    "noteLabel": "ውልቃዊ መዘኻኸሪ (ንዚ እዋን ጥራይ)",
+    "notePlaceholder": "ንዚ እዋን ውልቃዊ መዘኻኸሪ ጽሓፍ...",
+    "addDemoEntry": "መዘኻኸሪ ዓቅብ",
+    "clearSessionEntries": "መዘኻኸሪታት ኣጽሪ",
+    "examplesHeading": "ናሙና ግቤታት",
+    "syntheticTag": "ናሙና",
     "examples": {
-      "oneTitle": "ምሳሌ መዘኻኸሪ ግዜ (ልብ-ወለድ)",
-      "oneBody": "ሓጺር ዕለትን መዘኻኸርን ከመይ ከም ዝርአ ንምርኣይ ዝተዳለወ ምሳሌ።",
-      "twoTitle": "ምሳሌ ምልክት ድምጺ (ልብ-ወለድ)",
-      "twoBody": "00:42 — ናይ መርኣዪ ምልክት ጥራይ። ናይ ድምጺ ፋይል የለን።"
+      "oneTitle": "ናሙና መዘኻኸሪ",
+      "oneBody": "ሓጺር መዘኻኸሪ ኣብ ዝርዝርካ ከመይ ከም ዝርአ ዘርኢ ኣብነት።",
+      "twoTitle": "ናሙና ምልክት ድምጺ",
+      "twoBody": "00:42 — ናሙና ግዜ። ናይ ድምጺ ፋይል ኣይዕቀብን።"
     }
   },
   "learn": {
@@ -241,7 +241,7 @@
         "title": "ትካል ድለ",
         "summary": "ሓቀኛ ናይ ከባቢ ኣገልግሎታት ብጥንቃቐ ከመይ ክትረክብ ከም እትኽእል ምምዳብ።",
         "points": [
-          "ኣብዚ MVP ዘሎ ክፍሊ 'ሓገዝ ድለ' ናይ መርኣዪ ምሳሌታት ጥራይ ዝሓዘ እዩ።",
+          "ክፍሊ 'ሓገዝ ድለ' ናሙና ዝርዝራት ጥራይ የርኢ።",
           "ንሓቀኛ ኣገልግሎታት ሰዓታት ስራሕን ኣድራሻን ብዝእመኑ ምንጭታት ኣረጋግጽ።",
           "ኣብ ዝከኣለሉ እዋን መጓዓዝያ ወይ ውሑስ መራኸቢ ቦታ ኣቐዲምካ መድብ።"
         ]
@@ -255,7 +255,7 @@
       "ኣብ ከባቢይ ብዛዕባ ሕክምናዊ ወይ ሕጋዊ ደገፍ ሓበሬታ የድልየኒ ኣሎ።",
       "ሎሚ ጸኒሕካ ካባይ እንተዘይሰሚዕካ በጃኻ ደዊልካ ፈትሸኒ።"
     ],
-    "safetyPlanTitle": "ውልቃዊ መደብ ድሕነት (ኣብዚ እዋን ጥራይ)",
+    "safetyPlanTitle": "ውልቃዊ መደብ ድሕነት (ንዚ እዋን ጥራይ)",
     "safetyPlanSubtitle": "ኣማራጺ ዝርዝር፤ ዝኾነ ነገር ኣይዕቀብን ወይ ኣይካፈልን።",
     "safetyPlanItems": {
       "saferPlace": "ኣብ ቀረባ ክኸዶ ዝኽእል ውሑስ ቦታ ምሕሳብ (ጎረቤት፣ ዘመድ፣ ህዝባዊ ቦታ)።",
@@ -263,7 +263,7 @@
       "essentials": "ኣገደስቲ ነገራት ምዝካር (ቻርጀር ስልኪ፣ መታወቂያ፣ ንእሽቶ ገንዘብ፣ መድሃኒት)።",
       "codeWord": "ጻውዒት ከም ዘድልየኒ ንምሕባር ምስ ዓርኪ ቀሊል ተራ ቃል ምስምማዕ።"
     },
-    "assistantOpen": "ዝተጻሕፈ ሓጋዚ ክፈት (መርኣዪ)"
+    "assistantOpen": "መምርሒ ሓጋዚ ክፈት"
   },
   "emergency": {
     "title": "ህጹጽ ሓገዝ",
@@ -298,9 +298,9 @@
     }
   },
   "assistant": {
-    "title": "ዝተጻሕፈ ሓጋዚ (መርኣዪ)",
-    "disclaimer": "SCRIPTED DEMONSTRATION ASSISTANT – AI ኣይኮነን፣ ኣማኻሪ ኣይኮነን፣ ዘይተራኸበ እዩ። ኣቐዲሞም ዝተዳለዉ መልስታት ጥራይ።",
-    "prompt": "ኣቐዲሙ ዝተዳለወ መምርሒ ንምርኣይ ካብ ታሕቲ ምረጽ ወይ ሓጺር ቃል ጽሓፍ፡",
+    "title": "መምርሒ ሓጋዚ",
+    "disclaimer": "ቅልጡፍ መምርሒ ንምርካብ ኣርእስቲ ምረጽ ወይ ቃል ጽሓፍ። እዚ ሓጋዚ ሓፈሻዊ ሓበሬታ ይካፈል እምበር ናይ ክኢላ ደገፍ ኣይትክእን።",
+    "prompt": "ኣብ ታሕቲ ኣርእስቲ ምረጽ ወይ ቃል ጽሓፍ፡",
     "inputPlaceholder": "ቃል ጽሓፍ (ንኣብነት ሓገዝ፣ ሕጊ፣ ሕክምና)...",
     "send": "መምርሒ ኣርኢ",
     "quickTopics": {
@@ -314,9 +314,9 @@
       "urgent": "ቅልጡፍ ሓገዝ እንተድኣ ኣድልዩካ ኣብ ታሕቲ ዘለዉ ህጹጻት ቁጽርታት ርኣይ። ምድዋልን ዘይምድዋልን ውሳኔኻ እዩ።",
       "talk": "ሓገዝ ምሕታት ብሓንቲ ንእሽቶ ስጉምቲ ክጅምር ይኽእል። ኣብ 'ተምሃር' ውሽጢ 'ክብሎም ዝኽእል ቃላት' ርኣይ።",
       "contacts": "ኣብ 'ዝእመኑ ሰባት' ሰብ ብኢድ ወሲኽካ SMS ከተዳሉ ትኽእል። ኣብ ኣፕ መልእኽትኻ 'ስደድ' እንተዘይጠዊቕካ ዝኾነ ኣይስደድን።",
-      "privacy": "እዚ መርኣዪ ኣብ እዋን ምብጻሕካ ሓበሬታ ኣብ ግዜያዊ መዘኻኸሪ ጥራይ ይሕዝ፤ 'ውጻእ' ምስ ጠወቕካ የጽርዮ።"
+      "privacy": "ሓበሬታኻ ኣብ እዋን ምብጻሕካ ኣብዚ መሳርሒ ጥራይ ይጸንሕ፤ 'ውጻእ' ምስ ጠወቕካ ይጠፍእ።"
     },
-    "urgentMatchBanner": "ህጹጽ ቃል ተረኺቡ — ህጹጻት ቁጽርታት ኣብ ታሕቲ ተዘርዚሮም ኣለዉ። እዚ ቀሊል ምዝማድ ቃላት እምበር ገምጋም ክኢላ ኣይኮነን።"
+    "urgentMatchBanner": "ኣድላዪ እንተኾይኑ ክትድውል ምእንቲ ህጹጻት ቁጽርታት ኣብ ታሕቲ ተዘርዚሮም ኣለዉ።"
   },
   "readAloud": {
     "listen": "ብድምጺ ኣንብብ",
@@ -329,8 +329,8 @@
     "title": "ምምዕርራይ",
     "subtitle": "ኣብዚ መሳርሒ ኣማራጺ ሓለዋ PINን ምርጫ ምድዋልን ኣመሓድር።",
     "pinProtectionLabel": "ሓለዋ PIN",
-    "pinProtectionDesc": "ብነባሪ ዕጹው እዩ። ምስ ዝኽፈት ድሕሪ ምዝዛም ሕንቅልቅል 4-ኣሃዝ PIN ይሕተት።",
-    "pinDemoNotice": "ናይ መርኣዪ ደረጃ ሓለዋ ጥራይ — ናይ ሓቂ ደረጃ ድሕነት ኣይኮነን። ኣብዚ መሳርሒ ከም salted SHA-256 hash ጥራይ ይዕቀብ፤ ብግልጺ ጽሑፍ ኣይዕቀብን ወይ ናብ ካልእ ኣይስደድን።",
+    "pinProtectionDesc": "ብነባሪ ዕጹው እዩ። ምስ ዝኽፈት ድሕሪ ምዝዛም ሕንቅልቅል 4-ኣሃዝ PIN ይሕተት። ኣብዚ መሳርሒ ጥራይ ይዕቀብ።",
+    "pinDemoNotice": "",
     "createPinTitle": "4-ኣሃዝ PIN ፍጠር",
     "currentPinLabel": "ናይ ሕጂ 4-ኣሃዝ PIN",
     "newPinLabel": "ሓድሽ 4-ኣሃዝ PIN",
@@ -347,13 +347,13 @@
     "pinChangedSuccess": "PINካ ተሓዲሱ ኣሎ።",
     "pinDisabledSuccess": "ሓለዋ PIN ሕጂ ዕጹው እዩ።",
     "autoCallingLabel": "ቀጥታዊ ምድዋል",
-    "autoCallingDesc": "ብነባሪ ዕጹው እዩ። ንዝእመኑ ሰባት፣ ናይ መርኣዪ ሰባትን ህጹጻት መስመራትን ይሰርሕ።",
-    "autoCallingOffNote": "ዕጹው እንተኾይኑ፣ ደውል ምጥዋቕ ናይ ስልኪ ኣፕ ቅድሚ ምኽፋቱ ስምን ቁጽርን ዘርኢ መረጋገጺ መስኮት የርኢ።",
-    "autoCallingOnNote": "ክፉት እንተኾይኑ፣ ደውል ምጥዋቕ ብዘይ ተወሳኺ መረጋገጺ ብቐጥታ ናይ መሳርሒኻ ስልኪ ኣፕ (tel:) ይኸፍት።"
+    "autoCallingDesc": "ብነባሪ ዕጹው እዩ። ዕጹው እንተኾይኑ ናይ ስልኪ ኣፕ ቅድሚ ምኽፋቱ መረጋገጺ ይሓትት። ንኩሎም ሰባትን መስመራትን ይሰርሕ።",
+    "autoCallingOffNote": "",
+    "autoCallingOnNote": ""
   },
   "callConfirm": {
     "title": "ጻውዒት ስልኪ ኣረጋግጽ",
-    "notice": "ምርግጋጽ ናይ መሳርሒኻ ስልኪ ኣፕ (tel:) ይኸፍት። መሳርሒኻ መረጋገጺ ክሓትት ይኽእል፤ ናይ ስልኪ ኣፕ ምኽፋት ጻውዒት ከም ዝተዛዘመ ኣየረጋግጽን።",
+    "notice": "ምርግጋጽ ናይ መሳርሒኻ ስልኪ ኣፕ (tel:) ይኸፍት። ናይ ስልኪ ኣፕ ምኽፋት ጻውዒት ከም ዝተዛዘመ ኣየረጋግጽን።",
     "confirm": "ናይ ስልኪ ኣፕ ክፈት"
   }
 }

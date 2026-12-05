@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { UserCheck, LogIn, UserPlus, ShieldAlert } from 'lucide-react';
+import { UserCheck, LogIn, UserPlus } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import LanguageSelector from './LanguageSelector';
 import ExitButton from './ExitButton';
@@ -94,11 +94,6 @@ export default function AccountAccess({ onEnterApp, onQuickExit }) {
               onSubmit={handleDemoSubmit}
               className="p-4 rounded-xl bg-[#FAF8F5] border border-[#E5E0D5] space-y-3"
             >
-              <div className="flex items-center gap-2 text-xs font-semibold text-[#1F2937] bg-[#FEF3C7] px-3 py-2 rounded-lg">
-                <ShieldAlert className="w-4 h-4 shrink-0 text-[#B45309]" aria-hidden="true" />
-                <span>{t('account.demoNotice')}</span>
-              </div>
-
               <div>
                 <label htmlFor="demo-nick" className="block text-sm font-medium text-[#1F2937] mb-1">
                   {t('account.demoUsernameLabel')}

@@ -1,20 +1,18 @@
 /**
- * Fictional demonstration contacts ONLY.
- * Kept strictly separate from user-entered contacts.
- * Uses clearly identified demonstration phone numbers so users can test
- * the device dialer (tel:) and SMS preparation workflows without real numbers.
+ * Sample contacts kept separate from user-entered contacts.
+ * Uses non-real placeholder numbers for trying Call and SMS workflows.
  */
 export const DEMO_CONTACTS = [
   {
     id: 'demo-contact-1',
-    name: 'Abeba Tadesse (Demo)',
+    name: 'Abeba Tadesse',
     phone: '000-000-0001',
     relationship: 'family',
     isDemo: true,
   },
   {
     id: 'demo-contact-2',
-    name: 'Dawit Bekele (Demo)',
+    name: 'Dawit Bekele',
     phone: '000-000-0002',
     relationship: 'friend',
     isDemo: true,

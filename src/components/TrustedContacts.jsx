@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Plus, ArrowLeft, Info } from 'lucide-react';
+import { Plus, ArrowLeft } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { DEMO_CONTACTS } from '../data/demoContacts';
 import ContactCard from './ContactCard';
@@ -189,16 +189,9 @@ export default function TrustedContacts({ contacts, setContacts, onBack }) {
           </div>
         )}
 
-        <div className="flex items-start gap-2 text-xs text-[#4B5563] bg-[#F3EFE8] p-3 rounded-xl leading-relaxed">
-          <Info className="w-4 h-4 shrink-0 text-[#1B4332] mt-0.5" aria-hidden="true" />
-          <div>
-            <p>{t('contacts.callNotice')}</p>
-            <p className="mt-1">{t('app.historyNotice')}</p>
-          </div>
-        </div>
       </section>
 
-      {/* Strictly Separate Demo Contacts */}
+      {/* Separate Sample Contacts */}
       <section className="space-y-3 pt-2 border-t border-[#E5E0D5]">
         <div>
           <h2 className="text-sm font-bold text-[#374151]">{t('contacts.demoContactsHeading')}</h2>

@@ -61,22 +61,14 @@ export default function ScriptedAssistant({ onBack }) {
         <button
           type="button"
           onClick={onBack}
-          className="min-h-12 px-3 -ml-3 rounded-xl hover:bg-[#F3EFE8] text-sm font-medium text-[#1F2937] inline-flex items-center gap-1.5 cursor-pointer"
+          className="min-h-12 px-3 -ml-3 rounded-full hover:bg-[#EDF5EE] text-sm font-medium text-[#1B4332] inline-flex items-center gap-1.5 cursor-pointer transition-colors"
         >
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
           <span>{t('app.back')}</span>
         </button>
-        <div className="flex items-center justify-between gap-2">
-          <h1 className="text-xl font-bold text-[#1B4332]">{t('assistant.title')}</h1>
-          <span className="text-[11px] font-bold px-2.5 py-1 rounded-full bg-[#FEF3C7] text-[#1F2937]">
-            {t('app.notConnectedBadge')}
-          </span>
-        </div>
+        <h1 className="text-xl font-bold text-[#1B4332]">{t('assistant.title')}</h1>
+        <p className="text-xs text-[#4B5563] leading-relaxed">{t('assistant.disclaimer')}</p>
       </header>
-
-      <div className="p-3.5 rounded-xl bg-[#FEF3C7] text-xs font-semibold text-[#1F2937] leading-relaxed">
-        {t('assistant.disclaimer')}
-      </div>
 
       <section className="bg-white border border-[#E5E0D5] rounded-2xl p-4 space-y-4">
         <p className="text-xs font-medium text-[#4B5563]">{t('assistant.prompt')}</p>

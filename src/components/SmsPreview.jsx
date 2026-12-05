@@ -1,5 +1,5 @@
 import { useState, useCallback } from 'react';
-import { ArrowLeft, MapPin, Send, ShieldAlert } from 'lucide-react';
+import { ArrowLeft, MapPin, Send } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { buildSmsUri } from '../utils/privacyUtils';
 import LocationDescription from './LocationDescription';
@@ -114,19 +114,13 @@ export default function SmsPreview({ contact, onClose }) {
 
           <a
             href={smsHref || '#'}
-            className="w-full min-h-12 px-4 rounded-xl bg-[#1B4332] hover:bg-[#2D6A4F] text-[#FAF8F5] font-semibold text-sm inline-flex items-center justify-center gap-2"
+            className="w-full min-h-12 px-5 rounded-full bg-[#244D3B] hover:bg-[#1B4332] text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors"
           >
             <Send className="w-4 h-4" aria-hidden="true" />
             <span>{t('sms.openSmsApp')}</span>
           </a>
 
-          <div className="flex items-start gap-2 text-xs text-[#4B5563] bg-[#FEF3C7]/60 p-3 rounded-xl leading-relaxed">
-            <ShieldAlert className="w-4 h-4 shrink-0 text-[#B45309] mt-0.5" aria-hidden="true" />
-            <div>
-              <p>{t('sms.smsHonesty')}</p>
-              <p className="mt-1">{t('app.historyNotice')}</p>
-            </div>
-          </div>
+          <p className="text-xs text-[#4B5563] leading-relaxed">{t('sms.smsHonesty')}</p>
         </div>
       )}
     </section>

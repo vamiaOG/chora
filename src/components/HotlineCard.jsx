@@ -23,7 +23,7 @@ export default function HotlineCard({ hotline }) {
 
       <a
         href={telHref || '#'}
-        className="w-full min-h-12 px-4 rounded-xl bg-[#C0392B] hover:bg-[#A93226] text-white font-semibold text-sm inline-flex items-center justify-center gap-2"
+        className="w-full min-h-12 px-5 rounded-full bg-[#C0392B] hover:bg-[#A93226] text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors"
       >
         <Phone className="w-4 h-4" aria-hidden="true" />
         <span>

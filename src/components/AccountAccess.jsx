@@ -3,6 +3,7 @@ import { UserCheck, LogIn, UserPlus, KeyRound, ShieldAlert } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext';
 import LanguageSelector from './LanguageSelector';
 import ExitButton from './ExitButton';
+import { LotusEmblem } from './BotanicalArtwork';
 
 export default function AccountAccess({
   onEnterApp,
@@ -33,25 +34,35 @@ export default function AccountAccess({
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#1F2937] px-4 py-6">
-      <div className="w-full max-w-[420px] mx-auto space-y-5">
-        <div className="flex items-center justify-between gap-2">
-          <LanguageSelector />
-          <ExitButton onExit={onQuickExit} />
+    <div className="min-h-screen bg-[#FAF8F5] text-[#1F2937] flex flex-col">
+      <header className="sticky top-0 z-20 bg-white/95 backdrop-blur-sm border-b border-[#E2EAE3] px-4 py-2.5">
+        <div className="w-full max-w-[680px] mx-auto flex items-center justify-between gap-2">
+          <div className="inline-flex items-center gap-2 min-h-12">
+            <LotusEmblem className="w-8 h-8 shrink-0" />
+            <span className="text-lg font-bold text-[#1B4332] tracking-tight">
+              {t('app.brandName')}
+            </span>
+          </div>
+          <div className="flex items-center gap-2 shrink-0">
+            <LanguageSelector />
+            <ExitButton onExit={onQuickExit} />
+          </div>
         </div>
+      </header>
 
-        <main className="bg-white border border-[#E5E0D5] rounded-2xl shadow-sm p-6 space-y-5">
+      <div className="w-full max-w-[460px] mx-auto px-4 py-6">
+        <main className="bg-white border border-[#E2EAE3] rounded-3xl shadow-[0_6px_24px_rgba(27,67,50,0.05)] p-6 space-y-5">
           <header>
             <h1 className="text-2xl font-bold text-[#1B4332]">{t('account.title')}</h1>
             <p className="text-sm text-[#4B5563] mt-1">{t('account.subtitle')}</p>
           </header>
 
           {/* Prominent Guest Option */}
-          <div className="p-4 rounded-2xl bg-[#E8F0EC] border-2 border-[#1B4332]">
+          <div className="p-4 rounded-2xl bg-[#E5F2E7] border border-[#CFE3D2]">
             <button
               type="button"
               onClick={() => onEnterApp('guest')}
-              className="w-full min-h-12 px-4 py-3 rounded-xl bg-[#1B4332] hover:bg-[#2D6A4F] text-[#FAF8F5] font-semibold text-base inline-flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full min-h-12 px-5 py-3 rounded-full bg-[#244D3B] hover:bg-[#1B4332] text-white font-semibold text-base inline-flex items-center justify-center gap-2 cursor-pointer transition-colors"
             >
               <UserCheck className="w-5 h-5" aria-hidden="true" />
               <span>{t('account.guestButton')}</span>

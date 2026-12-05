@@ -1,6 +1,7 @@
 {
   "app": {
     "neutralTitle": "Pazilii Lakkoofsaa",
+    "brandName": "Puzzle",
     "online": "Toora irra",
     "offline": "Toora ala",
     "demoBadge": "AGARSIISA (DEMO)",
@@ -74,12 +75,15 @@
     "exitAria": "Battalumatti gara fuula pazilii idileetti ba'i (Escape)"
   },
   "dashboard": {
-    "title": "Deeggarsaafi Nageenya",
-    "subtitle": "Wanti hundi yeroo kanaaf meeshaa keessan qofa irra tura.",
+    "title": "Nageenyi Keessan Dursa Keenya.",
+    "subtitle": "Deeggarsa argadhaa, gargaarsa barbaadaa fi akkamitti nagaa turtan baradhaa.",
+    "emergencyBannerTitle": "Amma Gargaarsa Barbaadduu?",
+    "emergencyBannerSubtitle": "Tajaajiloota hatattamaa fi deeggarsaa dafaa argadhaa.",
+    "emergencyBannerButton": "Seensa Hatattamaa",
     "cards": {
       "contacts": {
         "title": "Namoota Amanamoo",
-        "subtitle": "Lakkoofsa dhuunfaa qindeessi & SMS qopheessi"
+        "subtitle": "Namoota amantan qindeessaa"
       },
       "findHelp": {
         "title": "Gargaarsa Barbaadi",
@@ -87,11 +91,11 @@
       },
       "record": {
         "title": "Galmeessi",
-        "subtitle": "Agarsiisa galmee fakkeessaa"
+        "subtitle": "Agarsiisa yaadannoo fakkeessaa"
       },
       "learn": {
         "title": "Baradhu",
-        "subtitle": "Qajeelfama, jechootaa fi karoora nageenyaa"
+        "subtitle": "Gorsa nageenyaa fi odeeffannoo fayyadu argadhu"
       }
     }
   },

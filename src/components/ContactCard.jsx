@@ -56,7 +56,7 @@ export default function ContactCard({ contact, onEdit, onDelete, onPrepareSms })
       <div className="grid grid-cols-2 gap-2.5 pt-1">
         <a
           href={telHref || '#'}
-          className="min-h-12 px-3 rounded-xl bg-[#1B4332] hover:bg-[#2D6A4F] text-[#FAF8F5] text-sm font-semibold inline-flex items-center justify-center gap-2"
+          className="min-h-12 px-4 rounded-full bg-[#244D3B] hover:bg-[#1B4332] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
         >
           <Phone className="w-4 h-4" aria-hidden="true" />
           <span>{t('contacts.call')}</span>
@@ -64,7 +64,7 @@ export default function ContactCard({ contact, onEdit, onDelete, onPrepareSms })
         <button
           type="button"
           onClick={() => onPrepareSms(contact)}
-          className="min-h-12 px-3 rounded-xl border border-[#1B4332] bg-white hover:bg-[#E8F0EC] text-[#1B4332] text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
+          className="min-h-12 px-4 rounded-full border border-[#CFE3D2] bg-[#EDF5EE] hover:bg-[#DFEDE1] text-[#1B4332] text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer transition-colors"
         >
           <MessageSquare className="w-4 h-4" aria-hidden="true" />
           <span>{t('contacts.sendSms')}</span>

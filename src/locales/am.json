@@ -1,6 +1,7 @@
 {
   "app": {
     "neutralTitle": "የቁጥር እንቆቅልሽ",
+    "brandName": "Puzzle",
     "online": "በመስመር ላይ",
     "offline": "ከመስመር ውጭ",
     "demoBadge": "ማሳያ (DEMO)",
@@ -74,12 +75,15 @@
     "exitAria": "ወደ መደበኛ የእንቆቅልሽ ገጽ በፍጥነት ውጣ (Escape)"
   },
   "dashboard": {
-    "title": "ድጋፍ እና ደህንነት",
-    "subtitle": "ሁሉም መረጃ በዚህ ክፍለ-ጊዜ በመሣሪያዎ ላይ ብቻ ይቆያል።",
+    "title": "ደህንነትዎ ቅድሚያችን ነው።",
+    "subtitle": "ድጋፍ ያግኙ፣ እርዳታ ይፈልጉ እና እንዴት ደህና መቆየት እንደሚችሉ ይወቁ።",
+    "emergencyBannerTitle": "አሁን እርዳታ ይፈልጋሉ?",
+    "emergencyBannerSubtitle": "የአስቸኳይ ጊዜ እና የድጋፍ አገልግሎቶችን በፍጥነት ያግኙ።",
+    "emergencyBannerButton": "አስቸኳይ መግቢያ",
     "cards": {
       "contacts": {
         "title": "የሚታመኑ እውቂያዎች",
-        "subtitle": "የግል እውቂያዎችን ያስተዳድሩ እና SMS ያዘጋጁ"
+        "subtitle": "የሚያምኗቸውን ሰዎች ያስተዳድሩ"
       },
       "findHelp": {
         "title": "እርዳታ ፈልግ",
@@ -87,11 +91,11 @@
       },
       "record": {
         "title": "መዝግብ",
-        "subtitle": "የተመሰለ የመዝገብ ማሳያ"
+        "subtitle": "የተመሰለ የግል ማስታወሻ ማሳያ"
       },
       "learn": {
         "title": "ተማር",
-        "subtitle": "መመሪያዎች፣ ሐረጎች እና የደህንነት ዕቅድ"
+        "subtitle": "የደህንነት ምክሮችን እና ጠቃሚ መረጃን ያግኙ"
       }
     }
   },

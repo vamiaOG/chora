@@ -1,6 +1,7 @@
 {
   "app": {
     "neutralTitle": "ሕንቅልቅል ቁጽሪ",
+    "brandName": "Puzzle",
     "online": "ኣብ መስመር",
     "offline": "ካብ መስመር ወጻኢ",
     "demoBadge": "መርኣዪ (DEMO)",
@@ -74,12 +75,15 @@
     "exitAria": "ብቕልጡፍ ናብ ተራ ገጽ ሕንቅልቅል ውጻእ (Escape)"
   },
   "dashboard": {
-    "title": "ደገፍን ድሕነትን",
-    "subtitle": "ኩሉ ሓበሬታ ኣብዚ እዋን ኣብ መሳርሒኻ ጥራይ ይጸንሕ።",
+    "title": "ድሕነትኩም ቀዳምነትና እዩ።",
+    "subtitle": "ደገፍ ርኸቡ፣ ሓገዝ ድለዩ ከምኡ'ውን ብኸመይ ውሑሳት ክትጸንሑ ከም እትኽእሉ ተምሃሩ።",
+    "emergencyBannerTitle": "ሕጂ ሓገዝ የድልየኩም ዶ?",
+    "emergencyBannerSubtitle": "ናይ ህጹጽ እዋንን ደገፍን ኣገልግሎታት ብቕልጡፍ ርኸቡ።",
+    "emergencyBannerButton": "ህጹጽ መእተዊ",
     "cards": {
       "contacts": {
         "title": "ዝእመኑ ሰባት",
-        "subtitle": "ውልቃዊ ቁጽርታት ኣመሓድር & SMS ኣዳሉ"
+        "subtitle": "ዝእመኑ ሰባት ኣመሓድሩ"
       },
       "findHelp": {
         "title": "ሓገዝ ድለ",
@@ -87,11 +91,11 @@
       },
       "record": {
         "title": "መዝግብ",
-        "subtitle": "ዝተመሰለ መርኣዪ መዝገብ"
+        "subtitle": "ዝተመሰለ መርኣዪ ውልቃዊ መዘኻኸሪ"
       },
       "learn": {
         "title": "ተምሃር",
-        "subtitle": "መምርሒታት፣ ሓረጋትን መደብ ድሕነትን"
+        "subtitle": "ምኽርታት ድሕነትን ጠቓሚ ሓበሬታን ርኸቡ"
       }
     }
   },

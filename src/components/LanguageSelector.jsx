@@ -1,12 +1,15 @@
-import { Globe } from 'lucide-react';
+import { Globe, ChevronDown } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function LanguageSelector() {
   const { language, setLanguage, languages, t } = useLanguage();
 
   return (
-    <div className="inline-flex items-center gap-1.5">
-      <Globe className="w-4 h-4 text-[#1B4332] shrink-0" aria-hidden="true" />
+    <div className="relative inline-flex items-center">
+      <Globe
+        className="w-4 h-4 text-[#244D3B] absolute left-3.5 pointer-events-none"
+        aria-hidden="true"
+      />
       <label htmlFor="app-language-select" className="sr-only">
         {t('app.languageLabel')}
       </label>
@@ -14,7 +17,7 @@ export default function LanguageSelector() {
         id="app-language-select"
         value={language}
         onChange={(e) => setLanguage(e.target.value)}
-        className="h-12 px-2.5 py-0 leading-normal rounded-xl border border-[#D1C9BA] bg-white text-sm font-medium text-[#1F2937] cursor-pointer"
+        className="appearance-none h-12 pl-9 pr-8 rounded-full border border-[#D4E0D7] bg-white hover:bg-[#F3F8F4] text-sm font-semibold text-[#1B4332] cursor-pointer transition-colors"
       >
         {languages.map((lang) => (
           <option key={lang.code} value={lang.code}>
@@ -22,6 +25,10 @@ export default function LanguageSelector() {
           </option>
         ))}
       </select>
+      <ChevronDown
+        className="w-4 h-4 text-[#244D3B] absolute right-3 pointer-events-none"
+        aria-hidden="true"
+      />
     </div>
   );
 }

@@ -28,7 +28,7 @@ export default function FacilityCard({ facility, onSelect }) {
       <button
         type="button"
         onClick={() => onSelect(facility)}
-        className="w-full min-h-12 px-4 rounded-xl border border-[#1B4332] bg-white hover:bg-[#E8F0EC] text-[#1B4332] text-sm font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer"
+        className="w-full min-h-12 px-4 rounded-full border border-[#CFE3D2] bg-[#EDF5EE] hover:bg-[#DFEDE1] text-[#1B4332] text-sm font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
       >
         <span>{t('findHelp.viewDetails')}</span>
         <ChevronRight className="w-4 h-4" aria-hidden="true" />

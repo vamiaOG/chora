@@ -14,6 +14,7 @@ import Learn from './components/Learn';
 import EmergencyAccess from './components/EmergencyAccess';
 import LanguageSelector from './components/LanguageSelector';
 import ExitButton from './components/ExitButton';
+import { LotusEmblem } from './components/BotanicalArtwork';
 
 const VALID_VIEWS = new Set([
   'dashboard',
@@ -141,35 +142,60 @@ function AppShell() {
     );
   }
 
+  const isDashboard = activeView === 'dashboard';
+
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#1F2937] flex flex-col">
-      {/* Persistent Top Bar (Exit button in fixed position on every unlocked screen) */}
-      <header className="sticky top-0 z-20 bg-[#FAF8F5]/95 backdrop-blur-sm border-b border-[#E5E0D5] px-4 py-2.5">
-        <div className="w-full max-w-[440px] mx-auto flex items-center justify-between gap-2">
+    <div className="min-h-screen bg-[#FAF8F5] text-[#1F2937] flex flex-col overflow-x-hidden">
+      {/* Persistent Top Bar matching reference (Brand left, Language + Exit pills right) */}
+      <header className="sticky top-0 z-20 bg-white/95 backdrop-blur-sm border-b border-[#E2EAE3] px-4 py-2.5">
+        <div className="w-full max-w-[680px] mx-auto flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
+            <button
+              type="button"
+              onClick={() => navigateTo('dashboard')}
+              className="inline-flex items-center gap-2 min-h-12 pr-2 rounded-full cursor-pointer"
+            >
+              <LotusEmblem className="w-8 h-8 shrink-0" />
+              <span className="text-lg font-bold text-[#1B4332] tracking-tight">
+                {t('app.brandName')}
+              </span>
+            </button>
             <span
-              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold border ${
+              className={`hidden xs:inline-flex sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold border ${
                 isOnline
-                  ? 'bg-[#E8F0EC] border-[#2D6A4F]/30 text-[#1B4332]'
+                  ? 'bg-[#EDF5EE] border-[#CFE3D2] text-[#1B4332]'
                   : 'bg-[#FEF3C7] border-[#D97706]/40 text-[#1F2937]'
               }`}
             >
               {isOnline ? (
-                <Wifi className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <Wifi className="w-3 h-3 shrink-0" aria-hidden="true" />
               ) : (
-                <WifiOff className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <WifiOff className="w-3 h-3 shrink-0" aria-hidden="true" />
               )}
               <span>{isOnline ? t('app.online') : t('app.offline')}</span>
             </span>
-            <LanguageSelector />
           </div>
 
-          <ExitButton onExit={handleQuickExit} />
+          <div className="flex items-center gap-2 shrink-0">
+            <LanguageSelector />
+            <ExitButton onExit={handleQuickExit} />
+          </div>
         </div>
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 w-full max-w-[440px] mx-auto px-4 py-6 pb-24">
+      <main
+        className={`flex-1 w-full max-w-[680px] mx-auto px-4 py-6 ${
+          isDashboard ? 'pb-10' : 'pb-24'
+        }`}
+      >
+        {!isOnline && (
+          <div className="sm:hidden mb-4 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-[#FEF3C7] border border-[#D97706]/40 text-[#1F2937]">
+            <WifiOff className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+            <span>{t('app.offline')}</span>
+          </div>
+        )}
+
         {activeView === 'dashboard' && <Dashboard onNavigate={navigateTo} />}
         {activeView === 'contacts' && (
           <TrustedContacts
@@ -196,41 +222,38 @@ function AppShell() {
         )}
       </main>
 
-      {/* Persistent Bottom Navigation keeping Emergency Access 1 tap away */}
-      <nav
-        aria-label="Primary navigation"
-        className="fixed bottom-0 inset-x-0 z-20 bg-white/95 backdrop-blur-sm border-t border-[#E5E0D5] px-4 py-2"
-      >
-        <div className="w-full max-w-[440px] mx-auto flex items-center gap-2.5">
-          <button
-            type="button"
-            onClick={() => navigateTo('dashboard')}
-            aria-current={activeView === 'dashboard' ? 'page' : undefined}
-            className={`min-h-12 px-4 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer ${
-              activeView === 'dashboard'
-                ? 'bg-[#E8F0EC] text-[#1B4332]'
-                : 'bg-[#F3EFE8] hover:bg-[#E5E0D5] text-[#1F2937]'
-            }`}
-          >
-            <Home className="w-4 h-4" aria-hidden="true" />
-            <span>{t('nav.dashboard')}</span>
-          </button>
+      {/* Sticky Bottom Bar on Sub-Views so Emergency Access is always 1 tap away */}
+      {!isDashboard && (
+        <nav
+          aria-label="Primary navigation"
+          className="fixed bottom-0 inset-x-0 z-20 bg-white/95 backdrop-blur-sm border-t border-[#E2EAE3] px-4 py-2.5"
+        >
+          <div className="w-full max-w-[680px] mx-auto flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => navigateTo('dashboard')}
+              className="min-h-12 px-4 rounded-full bg-[#EDF5EE] hover:bg-[#DFEDE1] text-[#1B4332] text-sm font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
+            >
+              <Home className="w-4 h-4" aria-hidden="true" />
+              <span>{t('nav.dashboard')}</span>
+            </button>
 
-          <button
-            type="button"
-            onClick={() => navigateTo('emergency')}
-            aria-current={activeView === 'emergency' ? 'page' : undefined}
-            className={`flex-1 min-h-12 px-4 rounded-xl text-sm font-bold inline-flex items-center justify-center gap-2 cursor-pointer ${
-              activeView === 'emergency'
-                ? 'bg-[#A93226] text-white ring-2 ring-[#D97706]'
-                : 'bg-[#C0392B] hover:bg-[#A93226] text-white'
-            }`}
-          >
-            <PhoneCall className="w-4 h-4" aria-hidden="true" />
-            <span>{t('nav.emergency')}</span>
-          </button>
-        </div>
-      </nav>
+            <button
+              type="button"
+              onClick={() => navigateTo('emergency')}
+              aria-current={activeView === 'emergency' ? 'page' : undefined}
+              className={`flex-1 min-h-12 px-5 rounded-full text-sm font-bold inline-flex items-center justify-center gap-2 cursor-pointer transition-colors ${
+                activeView === 'emergency'
+                  ? 'bg-[#A93226] text-white ring-2 ring-[#D97706]'
+                  : 'bg-[#244D3B] hover:bg-[#1B4332] text-white'
+              }`}
+            >
+              <PhoneCall className="w-4 h-4" aria-hidden="true" />
+              <span>{t('nav.emergency')}</span>
+            </button>
+          </div>
+        </nav>
+      )}
     </div>
   );
 }

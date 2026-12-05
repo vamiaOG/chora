@@ -1,6 +1,7 @@
 {
   "app": {
     "neutralTitle": "Number Puzzle",
+    "brandName": "Puzzle",
     "online": "Online",
     "offline": "Offline",
     "demoBadge": "DEMO",
@@ -74,24 +75,27 @@
     "exitAria": "Quick exit to neutral puzzle page (Escape key)"
   },
   "dashboard": {
-    "title": "Support & Safety",
-    "subtitle": "Everything stays on your device during this session.",
+    "title": "Your Safety. Our Priority.",
+    "subtitle": "Access support, find help, and learn how to stay safe.",
+    "emergencyBannerTitle": "Need Help Now?",
+    "emergencyBannerSubtitle": "Reach emergency and support services quickly.",
+    "emergencyBannerButton": "Emergency Access",
     "cards": {
       "contacts": {
         "title": "Trusted Contacts",
-        "subtitle": "Manage personal contacts & prepare SMS"
+        "subtitle": "Manage people you trust"
       },
       "findHelp": {
         "title": "Find Help",
-        "subtitle": "Browse fictional demo support listings"
+        "subtitle": "Browse demo support listings"
       },
       "record": {
         "title": "Record",
-        "subtitle": "Simulated recording demonstration"
+        "subtitle": "Simulated private note demo"
       },
       "learn": {
         "title": "Learn",
-        "subtitle": "Guides, phrases & safety checklist"
+        "subtitle": "Get safety tips and helpful information"
       }
     }
   },
